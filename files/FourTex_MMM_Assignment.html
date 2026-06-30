@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing Mix Modeling: FourTex Case</title>
+<style>
+:root {
+  --ink: #1f2937;
+  --muted: #64748b;
+  --line: #d9e2ec;
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --blue: #2563eb;
+  --green: #059669;
+  --amber: #d97706;
+  --red: #dc2626;
+}
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.62; }
+main { max-width: 980px; margin: 0 auto; padding: 38px 24px 70px; }
+.hero { background: linear-gradient(135deg, #0f172a, #334155); color: white; padding: 42px 34px; border-radius: 20px; margin-bottom: 28px; box-shadow: 0 14px 35px rgba(15,23,42,.18); }
+.hero h1 { margin: 0 0 8px; font-size: 2.15rem; line-height: 1.15; }
+.hero p { margin: 4px 0; color: #dbeafe; }
+h2 { margin-top: 44px; border-bottom: 1px solid var(--line); padding-bottom: 8px; font-size: 1.62rem; }
+h3 { margin-top: 28px; font-size: 1.22rem; color: #111827; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin: 18px 0; box-shadow: 0 8px 24px rgba(15,23,42,.06); }
+.callout { border-left: 6px solid var(--blue); background: white; border-radius: 14px; padding: 16px 18px; margin: 18px 0; box-shadow: 0 7px 20px rgba(15,23,42,.055); }
+.callout.note { border-left-color: var(--blue); }
+.callout.tip { border-left-color: var(--green); }
+.callout.important { border-left-color: var(--red); }
+.callout-title { font-weight: 800; margin-bottom: 8px; }
+.callout-body p { margin: 0 0 10px; }
+.callout-body p:last-child { margin-bottom: 0; }
+pre { background: #0f172a; color: #e5e7eb; padding: 18px; overflow-x: auto; border-radius: 14px; border: 1px solid #1e293b; font-size: .92rem; }
+code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+table { border-collapse: collapse; width: 100%; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 7px 20px rgba(15,23,42,.05); }
+th, td { border-bottom: 1px solid var(--line); padding: 11px 12px; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { background: #eef2ff; font-weight: 800; color: #111827; }
+tr:last-child td { border-bottom: none; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 14px; margin: 18px 0; }
+.kpi { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.kpi strong { display: block; font-size: 1.4rem; color: #0f172a; }
+.kpi span { color: var(--muted); font-size: .93rem; }
+.small { color: var(--muted); font-size: .95rem; }
+a { color: var(--blue); }
+.toc { background: #ffffff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 22px; }
+.toc a { text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<h1>Marketing Mix Modeling: FourTex Case</h1>
+<p>Simple Student Version</p>
+<p>Mehrnoosh Solgi</p>
+</section>
+
+<section class="toc">
+<strong>Contents</strong>
+<ol>
+<li><a href="#intro">Introduction</a></li>
+<li><a href="#eda">Exploratory Data Analysis</a></li>
+<li><a href="#model">Marketing Mix Modeling</a></li>
+<li><a href="#diagnostics">Model Diagnostics</a></li>
+<li><a href="#traffic">Traffic Drivers</a></li>
+<li><a href="#romi">Return on Marketing Investment</a></li>
+<li><a href="#allocation">Marketing Budget Allocation</a></li>
+<li><a href="#gt">Presentable Metrics Table</a></li>
+<li><a href="#conclusion">Conclusion and Recommendations</a></li>
+</ol>
+</section>
+
+<h2 id="intro">Introduction</h2>
+<div class="card">
+<p>FourTex is a clothing brand that uses Google AdWords, Facebook, TV, and radio ads. In this assignment, I check which ads help website traffic the most, how much return each ad gives, and how the company should spend its marketing budget.</p>
+</div>
+<div class="callout note"><div class="callout-title">Mrs. Schmidt&#x27;s Case Questions</div><div class="callout-body"><p>1. Which marketing mix instrument really drives the performance outcome, i.e. website traffic?</p><p>2. What is the return on marketing investment?</p><p>3. Should I keep pushing on with Google AdWords and Facebook ads? Should I stop advertising on TV and radio channels?</p></div></div>
+
+<h2>Preparation and set-up</h2>
+<h3>Packages</h3>
+<pre><code>library(tidyverse)
+library(janitor)
+library(scales)
+library(lubridate)
+library(forcats)
+library(viridis)
+library(gt)
+
+theme_set(theme_light())</code></pre>
+<h3>Data setup</h3>
+<pre><code>data &lt;- read_csv(&quot;data/data_fourtex.csv&quot;) |&gt;
+  clean_names()
+
+str(data)
+class(data)
+
+google_adwords &lt;- ts(data$google_adwords, frequency = 52, start = c(2020, 28))
+facebook &lt;- ts(data$facebook, frequency = 52, start = c(2020, 28))
+tv &lt;- ts(data$tv, frequency = 52, start = c(2020, 28))
+radio &lt;- ts(data$radio, frequency = 52, start = c(2020, 28))
+traffic &lt;- ts(data$traffic, frequency = 52, start = c(2020, 28))</code></pre>
+
+<h2 id="eda">Exploratory Data Analysis</h2>
+<h3>Plot the data</h3>
+<pre><code>online_total &lt;- google_adwords + facebook
+offline_total &lt;- tv + radio
+
+par(mfrow = c(3, 1))
+plot(traffic, col = &quot;blue&quot;, main = &quot;Online Traffic&quot;)
+plot(online_total, col = &quot;darkgreen&quot;, main = &quot;Online Spending&quot;)
+plot(offline_total, col = &quot;red&quot;, main = &quot;Offline Spending&quot;)
+par(mfrow = c(1, 1))</code></pre>
+<div class="callout note"><div class="callout-title">Question 1</div><div class="callout-body"><p>Looking at these plots, what do you observe? Do increases and decreases in online traffic coincide with online and offline spending? Do you see any seasonality or trend patterns?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 1</div><div class="callout-body"><p>Online traffic seems to move more with online spending than with offline spending. When Google AdWords and Facebook spending go up, traffic often goes up too. I do not see the same clear pattern for TV and radio.</p><p>I see some ups and downs over time, but I do not think the data is long enough to say there is strong seasonality. The main pattern is that traffic keeps some momentum from week to week, and online ads look more connected to traffic.</p></div></div>
+<div class="kpi-grid">
+<div class="kpi"><strong>77%</strong><span>Offline budget share</span></div>
+<div class="kpi"><strong>23%</strong><span>Online budget share</span></div>
+<div class="kpi"><strong>57</strong><span>Weekly observations</span></div>
+</div>
+<pre><code>sum_online &lt;- sum(online_total)
+sum_offline &lt;- sum(offline_total)
+total_spend &lt;- sum_online + sum_offline
+
+online_share &lt;- sum_online / total_spend
+offline_share &lt;- sum_offline / total_spend</code></pre>
+
+<h2 id="model">Marketing Mix Modeling</h2>
+<pre><code>data &lt;- data |&gt;
+  mutate(
+    lngoogle_adwords = log(google_adwords + 1),
+    lnfacebook = log(facebook + 1),
+    lntv = log(tv + 1),
+    lnradio = log(radio + 1),
+    lntraffic = log(traffic + 1)
+  )
+
+m &lt;- 1
+n &lt;- length(data$traffic)
+data$L1.lntraffic &lt;- c(rep(NA, m), data$lntraffic[1:(n - m)])
+
+modfit &lt;- lm(
+  lntraffic ~ L1.lntraffic + lngoogle_adwords + lnfacebook + lntv + lnradio,
+  data = data
+)
+
+summary(modfit)</code></pre>
+<div class="callout important"><div class="callout-title">Question 2</div><div class="callout-body"><p>Did you notice that we added the lagged traffic variable as an additional predictor to our model? Do you think including the first lagged traffic variable in the model makes sense? Why?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 2</div><div class="callout-body"><p>Yes, it makes sense. Website traffic in one week can affect traffic in the next week. For example, people may come back to the website again, or they may remember the brand from the previous week.</p><p></p><p>Adding lagged traffic helps the model control for this carry-over effect. This makes the results for the advertising variables more fair.</p></div></div>
+<table>
+<tr><th>Variable</th><th>Estimate</th><th>Interpretation</th></tr>
+<tr><td>Lagged traffic</td><td>0.5359</td><td>Strong traffic persistence</td></tr>
+<tr><td>Google AdWords</td><td>0.1554</td><td>Positive, marginally significant</td></tr>
+<tr><td>Facebook</td><td>0.1937</td><td>Positive and statistically significant</td></tr>
+<tr><td>TV</td><td>0.0046</td><td>Very small, not significant</td></tr>
+<tr><td>Radio</td><td>0.0070</td><td>Very small, marginal</td></tr>
+</table>
+<div class="callout note"><div class="callout-title">Question 3</div><div class="callout-body"><p>What is your interpretation of the estimated coefficients of the other advertising variables, Facebook, TV and radio?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 3</div><div class="callout-body"><p>The model is a log-log model, so I read the advertising coefficients as percent changes. Facebook has the strongest effect. A 10% increase in Facebook spending is related to about a 1.94% increase in website traffic. TV has a very small effect and is not significant. Radio is also very small. So, Facebook is the main driver among these three.</p></div></div>
+<div class="callout note"><div class="callout-title">Question 4</div><div class="callout-body"><p>Do you think the model predicted well the web traffic performance of FourTex?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 4</div><div class="callout-body"><p>I think the model predicts fairly well, but not perfectly. The R-squared is about 0.76, so the model explains a good amount of traffic movement.</p><p></p><p>The fitted line follows the main pattern, but it does not catch every spike or drop. I would use this model for general decisions, not for exact weekly forecasts.</p></div></div>
+
+<h2 id="diagnostics">Model Diagnostics</h2>
+<div class="callout important"><div class="callout-title">Task 1</div><div class="callout-body"><p>To assess the validity of your results, you need to follow a systematic diagnostic process to test the assumptions of linear regression summarized above. Perform the said residual diagnostics for the model and assess the results.</p></div></div>
+<pre><code>par(mfrow = c(2, 2))
+plot(modfit)
+par(mfrow = c(1, 1))
+
+resid_mod &lt;- residuals(modfit)
+hist(resid_mod, main = &quot;Histogram of Residuals&quot;, xlab = &quot;Residuals&quot;)
+qqnorm(resid_mod)
+qqline(resid_mod, col = &quot;red&quot;)
+acf(resid_mod, main = &quot;ACF of Model Residuals&quot;)
+
+if (requireNamespace(&quot;lmtest&quot;, quietly = TRUE)) {
+  lmtest::dwtest(modfit)
+  lmtest::bptest(modfit)
+}
+
+if (requireNamespace(&quot;car&quot;, quietly = TRUE)) {
+  car::vif(modfit)
+}
+
+shapiro.test(resid_mod)
+
+cook_values &lt;- cooks.distance(modfit)
+plot(cook_values, type = &quot;h&quot;, main = &quot;Cook&#x27;s Distance&quot;, ylab = &quot;Cook&#x27;s Distance&quot;)
+abline(h = 4 / length(cook_values), col = &quot;red&quot;, lty = 2)
+which(cook_values &gt; 4 / length(cook_values))</code></pre>
+<div class="callout tip"><div class="callout-title">Task 1 Assessment</div><div class="callout-body"><p>I checked the main regression assumptions using the diagnostic plots and tests. The residuals should look random in the residuals vs fitted plot. If there is a clear curve, then the model form may not be right. The Q-Q plot and Shapiro test check if residuals are close to normal. The scale-location plot and Breusch-Pagan test check if the variance is constant. Because this is weekly data, I also checked autocorrelation with the ACF plot and Durbin-Watson test. The lagged traffic variable helps, but it is still important to check. I also used VIF to check multicollinearity and Cook's distance to find weeks that may have too much influence. Overall, the model is okay for this assignment and for basic business recommendations. Still, the results should be used carefully because this is time-series marketing data.</p></div></div>
+
+<h2 id="traffic">What Drives Web Traffic Performance?</h2>
+<pre><code>beta_adwords &lt;- summary(modfit)$coefficients[3, 1]
+beta_facebook &lt;- summary(modfit)$coefficients[4, 1]
+beta_tv &lt;- summary(modfit)$coefficients[5, 1]
+beta_radio &lt;- summary(modfit)$coefficients[6, 1]
+
+average_traffic &lt;- mean(traffic)
+average_adwords &lt;- mean(google_adwords)
+average_facebook &lt;- mean(facebook)
+average_tv &lt;- mean(tv)
+average_radio &lt;- mean(radio)
+
+theta_adwords &lt;- beta_adwords * (average_traffic / average_adwords)
+theta_facebook &lt;- beta_facebook * (average_traffic / average_facebook)
+theta_tv &lt;- beta_tv * (average_traffic / average_tv)
+theta_radio &lt;- beta_radio * (average_traffic / average_radio)
+
+adwords_contribution &lt;- theta_adwords * sum(google_adwords)
+facebook_contribution &lt;- theta_facebook * sum(facebook)
+tv_contribution &lt;- theta_tv * sum(tv)
+radio_contribution &lt;- theta_radio * sum(radio)</code></pre>
+<table>
+<tr><th>Media</th><th>Traffic Contribution</th><th>Share of Media-Generated Traffic</th></tr>
+<tr><td>Facebook</td><td>72,261,042</td><td>53.7%</td></tr>
+<tr><td>AdWords</td><td>57,994,699</td><td>43.1%</td></tr>
+<tr><td>Radio</td><td>2,597,922</td><td>1.9%</td></tr>
+<tr><td>TV</td><td>1,704,751</td><td>1.3%</td></tr>
+</table>
+
+<h2 id="romi">Return on Marketing Investment</h2>
+<table>
+<tr><th>Media</th><th>Traffic Contribution</th><th>Cost</th><th>TROMI</th></tr>
+<tr><td>Facebook</td><td>72,261,042</td><td>6,437,100</td><td>11.2</td></tr>
+<tr><td>AdWords</td><td>57,994,699</td><td>8,999,557</td><td>6.4</td></tr>
+<tr><td>Radio</td><td>2,597,922</td><td>10,939,111</td><td>0.2</td></tr>
+<tr><td>TV</td><td>1,704,751</td><td>41,593,933</td><td>0.0</td></tr>
+</table>
+<div class="callout note"><div class="callout-title">Question 5</div><div class="callout-body"><p>What is your conclusion with regard to traffic generated and cost incurred? Which media returns the most and least?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 5</div><div class="callout-body"><p>Facebook gives the best return. It creates about 72.3 million visits and costs about 6.4 million. Google AdWords is also strong. It creates about 58.0 million visits and costs about 9.0 million. TV gives the weakest return. It costs the most, about 41.6 million, but creates only about 1.7 million visits. Radio is a little better than TV, but still much weaker than Facebook and Google AdWords.</p></div></div>
+<div class="callout note"><div class="callout-title">Question 6</div><div class="callout-body"><p>Are you surprised that the traffic return on investment for TV and radio is zero? Why do you think that the company invested so much in TV and radio channels although their traffic return is absent?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 6</div><div class="callout-body"><p>I am not very surprised because the outcome here is website traffic. TV and radio may help people know the brand, but they may not make people visit the website right away. The company may have spent a lot on TV and radio because these are traditional channels with large reach. They may help brand awareness, but for website traffic they do not perform well in this model.</p></div></div>
+
+<h2 id="allocation">Marketing Budget Allocation</h2>
+<table>
+<tr><th>Media</th><th>Actual Spend Share</th><th>Optimal Allocation</th></tr>
+<tr><td>AdWords</td><td>13.2%</td><td>43.1%</td></tr>
+<tr><td>Facebook</td><td>9.5%</td><td>53.7%</td></tr>
+<tr><td>TV</td><td>61.2%</td><td>1.3%</td></tr>
+<tr><td>Radio</td><td>16.1%</td><td>1.9%</td></tr>
+</table>
+<div class="callout note"><div class="callout-title">Question 7</div><div class="callout-body"><p>What is your conclusion? Is the optimal allocation different from the actual spending? What would you suggest FourTex in terms of how they should deploy their marketing resources to boost the web traffic performance? Would the optimal allocation be different for a different performance metric, such as sales?</p></div></div>
+<div class="callout tip"><div class="callout-title">Answer 7</div><div class="callout-body"><p>Yes, the optimal allocation is very different from actual spending. Right now, most money goes to TV. But the model says most money should go to Facebook and Google AdWords. The suggested split is about 54% Facebook, 43% Google AdWords, 2% radio, and 1% TV. This could change if the goal was sales instead of traffic.</p></div></div>
+
+<h2 id="gt">Presentable Metrics Table</h2>
+<div class="callout important"><div class="callout-title">Task 2</div><div class="callout-body"><p>So far, we have built a small table of metrics in a dataframe called df. Make the table presentable using gt package. Below the table, explain what each metrics mean. Also, explain why unit effect is the same as TROMI.</p></div></div>
+<pre><code>df |&gt;
+  mutate(
+    traffic = round(traffic, 0),
+    cost = round(cost, 0),
+    roi = round(roi, 1),
+    costshare = round(costshare, 4),
+    beta = round(beta, 4),
+    opt_alloca = round(opt_alloca, 4),
+    unit_effect = roi
+  ) |&gt;
+  gt() |&gt;
+  tab_header(
+    title = &quot;FourTex Media Performance Metrics&quot;,
+    subtitle = &quot;Simple table of traffic, cost, return, and suggested spending&quot;
+  ) |&gt;
+  cols_label(
+    media_names = &quot;Media&quot;,
+    traffic = &quot;Traffic Contribution&quot;,
+    cost = &quot;Cost&quot;,
+    roi = &quot;TROMI&quot;,
+    costshare = &quot;Actual Spend Share&quot;,
+    beta = &quot;Elasticity&quot;,
+    opt_alloca = &quot;Optimal Allocation&quot;,
+    unit_effect = &quot;Unit Effect&quot;
+  ) |&gt;
+  fmt_number(columns = c(traffic, cost), decimals = 0, use_seps = TRUE) |&gt;
+  fmt_number(columns = c(roi, beta, unit_effect), decimals = 3) |&gt;
+  fmt_percent(columns = c(costshare, opt_alloca), decimals = 1) |&gt;
+  tab_source_note(source_note = &quot;TROMI is traffic contribution divided by media cost.&quot;)</code></pre>
+<table>
+<tr><th>Media</th><th>Traffic Contribution</th><th>Cost</th><th>TROMI</th><th>Actual Spend Share</th><th>Elasticity</th><th>Optimal Allocation</th><th>Unit Effect</th></tr>
+<tr><td>AdWords</td><td>57,994,699</td><td>8,999,557</td><td>6.4</td><td>13.2%</td><td>0.1554</td><td>43.1%</td><td>6.4</td></tr>
+<tr><td>Facebook</td><td>72,261,042</td><td>6,437,100</td><td>11.2</td><td>9.5%</td><td>0.1937</td><td>53.7%</td><td>11.2</td></tr>
+<tr><td>TV</td><td>1,704,751</td><td>41,593,933</td><td>0.0</td><td>61.2%</td><td>0.0046</td><td>1.3%</td><td>0.0</td></tr>
+<tr><td>Radio</td><td>2,597,922</td><td>10,939,111</td><td>0.2</td><td>16.1%</td><td>0.0070</td><td>1.9%</td><td>0.2</td></tr>
+</table>
+<div class="callout tip"><div class="callout-title">Task 2 Explanation</div><div class="callout-body"><p><code>media_names</code> identifies each advertising channel. <code>traffic</code> is the estimated traffic contribution generated by that channel. <code>cost</code> is total spending on that channel. <code>roi</code>, or TROMI, is traffic return on marketing investment: estimated traffic contribution divided by cost. <code>costshare</code> is the channel's actual share of total marketing spending. <code>beta</code> is the estimated elasticity from the log-log model. <code>opt_alloca</code> is the recommended budget share from elasticity-based allocation.</p><p>Unit effect is the same as TROMI in this setup because media contribution is calculated as unit effect multiplied by total media spending. TROMI is contribution divided by total media spending. Therefore, contribution divided by spending equals the unit effect.</p></div></div>
+
+<h2 id="conclusion">Conclusion and Recommendations for Mrs. Schmidt</h2>
+<div class="callout tip"><div class="callout-title">Recommendation 1: Which instrument drives website traffic?</div><div class="callout-body"><p>Facebook is the strongest driver of website traffic. Google AdWords is second. TV and radio add very little website traffic in this model.</p></div></div>
+<div class="callout tip"><div class="callout-title">Recommendation 2: What is the return on marketing investment?</div><div class="callout-body"><p>Facebook has the best return, about 11.2 visits per monetary unit spent. Google AdWords is also good at about 6.4. Radio is low at about 0.2, and TV rounds to zero.</p></div></div>
+<div class="callout tip"><div class="callout-title">Recommendation 3: Should FourTex keep pushing Google AdWords and Facebook? Should it stop TV and radio?</div><div class="callout-body"><p>FourTex should keep spending on Facebook and Google AdWords. If the goal is website traffic, the company should reduce TV and radio spending a lot. I would not remove TV and radio completely until sales and brand awareness are checked, but they should not receive such a large share of the traffic budget.</p></div></div>
+<div class="callout important"><div class="callout-title">Final managerial conclusion</div><div class="callout-body"><p>Mrs. Schmidt can show that Facebook and Google AdWords bring the most website traffic and the best return. TV and radio use most of the budget but do not bring much website traffic. My recommendation is about 54% Facebook, 43% Google AdWords, 2% radio, and 1% TV for a website-traffic goal.</p></div></div>
+<p class="small">Prepared as a Quarto-style assignment file with visible code, callout-formatted questions/tasks, and a polished HTML submission version.</p>
+</main>
+</body>
+</html>

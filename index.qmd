@@ -1,0 +1,136 @@
+---
+title: "Mehrnoosh Solgi"
+subtitle: "Digital Marketing Analytics Portfolio"
+description: "Portfolio of Mehrnoosh Solgi, focused on digital marketing analytics, dashboards, website traffic analytics, campaign performance, and marketing strategy."
+---
+
+::: {.hero-card}
+::: {.profile-wrap}
+![](images/profile.jpg){alt="Professional headshot of Mehrnoosh Solgi"}
+:::
+
+::: {.hero-text}
+## Hi, I am Mehrnoosh.
+
+I am a digital marketing graduate student with a background in business, marketing, and data analytics. I enjoy work that connects strategy, creativity, and measurable results.
+
+This portfolio shows my projects in marketing analytics, website traffic analysis, dashboards, digital strategy, and brand communication.
+
+[View Analytics Projects](marketing-analytics.qmd){.portfolio-btn} [Download Resume](files/Mehrnoosh_Solgi_Resume.pdf){.portfolio-btn .secondary}
+:::
+:::
+
+## Portfolio overview {#overview}
+
+This website is my professional portfolio for recruiters, hiring managers, and employers who want to see the kind of work I can do. I kept the design simple and clean so the focus stays on my projects, skills, and experience.
+
+My main career interest is digital marketing analytics. I am especially interested in website traffic, campaign performance, customer insights, SEO, dashboards, and marketing strategy.
+
+## Career focus {#career}
+
+I am looking for entry-level opportunities where I can use both marketing knowledge and data skills. Roles that fit my interests include digital marketing analyst, marketing analyst, performance marketing analyst, SEO analyst, marketing insights assistant, and social media analytics assistant.
+
+::: {.grid .three}
+::: {.card}
+::: {.metric}
+5+
+:::
+**Projects**
+
+Portfolio work in analytics, dashboards, web traffic, digital strategy, and content.
+:::
+
+::: {.card}
+::: {.metric}
+GA4
+:::
+**Website analytics**
+
+Traffic reports, source analysis, engagement, page views, and improvement ideas.
+:::
+
+::: {.card}
+::: {.metric}
+SQL
+:::
+**Technical tools**
+
+R, Quarto, Shiny, BigQuery, Tableau, Excel, GitHub, and SQL.
+:::
+:::
+
+## Skills {#skills}
+
+Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SEO, social media management, marketing research, Photoshop, WordPress, GitHub, Excel, and PowerPoint.
+
+## Education {#education}
+
+**M.S. Digital Marketing**, Cal Poly Pomona, 2025 - Present
+
+**B.B.A. Business Administration and Management**, Ca' Foscari University, Venice, Italy, 2019 - 2024
+
+**Erasmus Exchange Program**, Friedrich-Alexander-Universität, Germany
+
+## Experience highlights {#experience}
+
+::: {.grid}
+::: {.card}
+### Marketing Specialist
+
+**FESP S.R.L, Italy**
+
+Managed social media channels, supported website development, published marketing content, conducted market research, and designed brochures for international business communication.
+:::
+
+::: {.card}
+### Teaching Assistant
+
+**Cal Poly Pomona**
+
+Supported undergraduate business courses, helped with practice sessions, graded assignments, and provided academic support to students.
+:::
+:::
+
+## Featured work {#featured}
+
+::: {.grid}
+::: {.card}
+### Marketing Access Scorecard
+
+Final analytics project measuring Spanish-language digital accessibility across U.S. brands.
+
+[Read project](marketing-analytics.qmd#mas)
+:::
+
+::: {.card}
+### Website Traffic Analytics
+
+GA4 project reviewing portfolio traffic, top pages, events, and improvement opportunities.
+
+[Read project](traffic-analytics.qmd)
+:::
+
+::: {.card}
+### Campaign Dashboard and Shiny App
+
+Interactive dashboard and Shiny app project for exploring campaign performance.
+
+[Read project](marketing-analytics.qmd#dashboard)
+:::
+
+::: {.card}
+### FESP Brochure Design
+
+Professional brochure design and B2B brand communication for FESP's UAE office.
+
+[Read project](digital-marketing.qmd#fesp)
+:::
+:::
+
+## Contact {#contact}
+
+::: {.callout-note}
+**Email:** msolgi@cpp.edu | mehrnoosh.solgi@gmail.com  
+**Phone:** (310) 692-3232  
+**LinkedIn:** linkedin.com/in/m-solgi-790ba977
+:::

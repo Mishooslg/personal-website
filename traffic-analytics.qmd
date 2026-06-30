@@ -1,0 +1,86 @@
+---
+title: "Website Traffic Analytics"
+---
+
+::: {.hero-card #intro}
+![](images/profile.jpg){.profile-img fig-alt="Professional headshot of Mehrnoosh Solgi"}
+
+::: {.hero-text}
+## Website traffic analytics
+
+This page shows how I use GA4 to review my portfolio website traffic. I use this as a small but practical example of how analytics can improve a digital experience.
+
+[View GA4 Snapshot](files/GA4_Report_Snapshot.pdf){.btn}
+:::
+:::
+
+## Why this matters {#why}
+
+A portfolio website is also a marketing channel. If I want recruiters and employers to understand my work, I need to know which pages they visit, how they find the site, and what content gets attention.
+
+## Data source {#data}
+
+The data comes from a Google Analytics 4 report snapshot for my portfolio website. The report covers the last 30 days from May 30 to June 28, 2026.
+
+[View GA4 report snapshot](files/GA4_Report_Snapshot.pdf)
+
+## Key metrics {#metrics}
+
+:::: {.grid .three}
+::: {.card}
+### 6 active users
+
+Small early audience, useful for testing the website experience.
+:::
+
+::: {.card}
+### 5 new users
+
+Most users were new, which is expected for a portfolio site that is still growing.
+:::
+
+::: {.card}
+### 34 events
+
+Events show that visitors interacted with pages on the site.
+:::
+::::
+
+## Main findings {#findings}
+
+- Most traffic came from direct visits, which means people likely opened the website from a direct link.
+- The home page received the most views, so it needs to quickly explain who I am and what kind of work I do.
+- The presentation page also received views, which means the presentation section should be clear and polished.
+- Traffic is still small, so this is an early-stage analysis. The value is setting up tracking and learning how to improve.
+
+## Improvement actions {#actions}
+
+:::: {.grid}
+::: {.card}
+### Improve the home page
+
+Make the first section stronger with a clear career focus, photo, skills, and project highlights.
+:::
+
+::: {.card}
+### Add project links
+
+Make each project easy to open, with short summaries and clear business value.
+:::
+
+::: {.card}
+### Improve SEO
+
+Use keywords such as digital marketing analytics, GA4, SEO, Shiny, Quarto, and marketing dashboards.
+:::
+
+::: {.card}
+### Track future behavior
+
+Continue checking which pages receive the most views and where visitors drop off.
+:::
+::::
+
+## Business value {#business-value}
+
+For a portfolio website, website traffic analytics helps me treat myself like a brand. Instead of guessing what visitors care about, I can use data to improve the website and make it more useful for employers.

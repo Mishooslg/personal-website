@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - images/**
+    - files/**
+
+website:
+  title: "Mehrnoosh Solgi | Digital Marketing Analytics"
+  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: traffic-analytics.qmd
+        text: Website Traffic Analytics
+      - href: presentation.qmd
+        text: Presentation
+      - href: resume.qmd
+        text: Resume
+  page-footer: "Mehrnoosh Solgi | Digital Marketing Analytics Portfolio"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    page-layout: article
+execute:
+  echo: false
+  warning: false
+  message: false

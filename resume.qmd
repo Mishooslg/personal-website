@@ -1,0 +1,71 @@
+---
+title: "Resume"
+---
+
+::: {.hero-card #intro}
+![](images/profile.jpg){.profile-img fig-alt="Professional headshot of Mehrnoosh Solgi"}
+
+::: {.hero-text}
+## Resume
+
+This page gives a short version of my resume. A full PDF version is available for download.
+
+[Download Resume PDF](files/Mehrnoosh_Solgi_Resume.pdf){.btn}
+:::
+:::
+
+## Professional summary {#summary}
+
+I am a digital marketing graduate student with experience in social media, content development, marketing research, website support, brochure design, and data analytics. I am interested in roles where I can combine marketing strategy with analytics tools such as GA4, R, SQL, Tableau, BigQuery, Quarto, and Shiny.
+
+## Education {#education}
+
+::: {.resume-box}
+### M.S. Digital Marketing
+Cal Poly Pomona, 2025 - Present
+:::
+
+::: {.resume-box}
+### B.B.A. Business Administration and Management
+Ca' Foscari University, Venice, Italy, 2019 - 2024
+:::
+
+::: {.resume-box}
+### Erasmus Exchange Program
+Friedrich-Alexander-Universität, Germany
+:::
+
+## Experience {#experience}
+
+::: {.resume-box}
+### Marketing Specialist, FESP S.R.L
+Managed social media channels, supported website launch, published monthly marketing content, conducted marketing research, designed brochures, and supported international communication.
+:::
+
+::: {.resume-box}
+### Teaching Assistant, Cal Poly Pomona
+Supported business and marketing courses, helped students in practice sessions, graded assignments, and provided academic guidance.
+:::
+
+::: {.resume-box}
+### Marketing and Communications Intern, FORMOLDS S.R.L
+Supported corporate communication, direct marketing policies, and media campaign planning for an event in Germany.
+:::
+
+::: {.resume-box}
+### Line Assistant, Amazon
+Managed daily operations across production lines, supported workforce planning, and made data-informed decisions during high-demand periods.
+:::
+
+## Skills {#skills}
+
+[Google Analytics Certified]{.tag} [SPSS]{.tag} [Tableau]{.tag} [R Programming]{.tag} [BigQuery]{.tag} [SQL]{.tag} [SEO]{.tag} [Social Media Management]{.tag} [Marketing Research]{.tag} [WordPress]{.tag} [Photoshop]{.tag} [Excel]{.tag} [PowerPoint]{.tag} [Quarto]{.tag}
+
+## Contact {#contact}
+
+::: {.callout}
+**Email:** msolgi@cpp.edu | mehrnoosh.solgi@gmail.com  
+**Phone:** (310) 692-3232  
+**LinkedIn:** linkedin.com/in/m-solgi-790ba977  
+**GitHub:** github.com/Mishooslg
+:::

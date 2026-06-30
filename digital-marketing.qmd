@@ -1,0 +1,63 @@
+---
+title: "Digital Marketing Projects"
+description: "Digital marketing projects by Mehrnoosh Solgi, including brochure design, social media strategy, and retail strategy."
+---
+
+This page highlights digital marketing projects where I worked on strategy, communication, content planning, audience analysis, and brand presentation.
+
+## Project list {#list}
+
+::: {.project #fesp}
+### FESP UAE Brochure Design and Brand Communication
+
+**Type:** Professional work  
+**Focus:** B2B communication, brochure design, international marketing
+
+I created professional brochures for FESP MOLD SRL to support the company's communication for its UAE office. The brochures presented the company's mold production services, core values, product areas, and contact information in a clear visual format.
+
+::: {.role}
+**My role:** I worked on brochure design, content organization, visual layout, and brand communication. I helped turn technical company information into marketing material that could be used with potential clients.
+:::
+
+**Tools and skills:** Photoshop, brochure design, content editing, visual branding, B2B marketing.
+
+Project file available upon request.
+:::
+
+::: {.project #tri}
+### TRI Social Media Strategy Proposal
+
+**Type:** Group project  
+**Focus:** Social media strategy, nonprofit giving campaign, donor engagement
+
+This project created a social media strategy proposal for the Trauma Resource Institute Scholarship Fund Giving Campaign. The goal was to strengthen TRI's digital presence and support donations through Facebook, Instagram, and LinkedIn.
+
+::: {.role}
+**My role:** I contributed to the group work by supporting audience analysis, social media ideas, campaign messaging, and presentation development. My focus was on making the campaign clear, emotional, and action-oriented.
+:::
+
+**Tools and skills:** PowerPoint, social media research, campaign planning, audience segmentation, content ideas.
+
+Project file available upon request.
+:::
+
+::: {.project #erewhon}
+### Erewhon Retail Strategy
+
+**Type:** Group project  
+**Focus:** Retail strategy, customer analysis, loyalty, digital experience
+
+This project analyzed Erewhon's current retail strategy and recommended ways to improve customer loyalty, digital engagement, and the shopping experience. The project connected brand positioning, customer behavior, loyalty tiers, and fulfillment options.
+
+::: {.role}
+**My role:** I supported the group project by helping with strategy development, customer analysis, and presentation content. I also helped connect retail recommendations to customer experience and digital engagement.
+:::
+
+**Tools and skills:** Retail strategy, customer analysis, PowerPoint, loyalty strategy, digital journey mapping.
+
+Project file available upon request.
+:::
+
+## What these projects show {#skills}
+
+These projects show that I can work on both the creative and strategic sides of digital marketing. I can organize information, think about the target audience, create marketing materials, and connect communication decisions to business goals.

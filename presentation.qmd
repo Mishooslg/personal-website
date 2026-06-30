@@ -1,0 +1,99 @@
+---
+title: "Presentation"
+subtitle: "Marketing Access Scorecard"
+---
+
+::: {.hero-card #intro}
+![](images/profile.jpg){.profile-img fig-alt="Professional headshot of Mehrnoosh Solgi"}
+
+::: {.hero-text}
+## Featured presentation
+
+This presentation highlights my strongest analytics project: the Marketing Access Scorecard. It shows how marketing data can be used to measure whether brands are serving Spanish-speaking Latino consumers well across digital touchpoints.
+
+[Download Presentation](files/MAS_Final_Presentation.pptx){.btn} [Read Project Summary](marketing-analytics.qmd#mas){.btn .secondary}
+:::
+:::
+
+## Intended audience {#audience}
+
+The main audience for this presentation is marketing managers, brand teams, research teams, DEI leaders, and business decision makers. It is also useful for recruiters and employers who want to see how I explain an analytics project in a clear business-focused way.
+
+## Business problem {#problem}
+
+::: {.slide-card}
+### Brands are investing in marketing, but access is not equal.
+
+Many U.S. brands spend large budgets on digital marketing, but their Spanish-language customer experience is often incomplete. Some brands may show diverse visuals, but the website, app, email follow-up, or customer service may not fully support Spanish-speaking consumers.
+
+This creates a business problem because brands can lose trust, miss conversions, and fail to serve a large consumer segment.
+:::
+
+## Analytics approach {#approach}
+
+::: {.slide-card}
+### Turning inclusion into measurable scores
+
+- Built a Marketing Access Scorecard to measure Spanish-language digital accessibility.
+- Evaluated 28 U.S. brands across 7 industries.
+- Scored each brand across eight digital dimensions, including website, app, customer service, promotions, clarity, visual appearance, terms and warnings, and email follow-up.
+- Compared brand and industry performance to find where companies performed well and where they needed improvement.
+:::
+
+## My role {#role}
+
+::: {.slide-card}
+### AO1 and scorecard development
+
+My main role was AO1, which focused on developing metrics to assess how well brands reach Spanish-speaking Latino consumers. I also contributed to the abstract, business problem, significance of the topic, and current digital marketing practice sections marked with my name in the report.
+
+This role helped me practice defining a marketing problem, building measurable dimensions, and explaining why the results matter for business decisions.
+:::
+
+## Key findings {#findings}
+
+:::: {.grid .three}
+::: {.card}
+### 28 brands
+
+Brands were reviewed across different consumer-facing industries.
+:::
+
+::: {.card}
+### 7 industries
+
+The scorecard compared performance across industry groups.
+:::
+
+::: {.card}
+### 8 dimensions
+
+Each brand was measured across digital accessibility and customer experience areas.
+:::
+::::
+
+::: {.slide-card}
+- The average brand score showed partial progress, but many brands still had clear gaps.
+- Visual appearance was stronger than deeper customer experience areas.
+- App experience and email follow-up were two of the weakest areas.
+- Website quality was one of the strongest indicators of overall MAS performance.
+:::
+
+## Recommendations {#recommendations}
+
+::: {.slide-card}
+- Improve Spanish-language website and app experiences first.
+- Make email follow-up and post-interaction communication more consistent in Spanish.
+- Use GA4, SEO analysis, and social media analytics to promote the MAS tool and reach the right B2B audience.
+- Create a unified dashboard so leadership can track website, LinkedIn, YouTube, podcast, and conversion performance in one place.
+:::
+
+## Skills shown {#skills}
+
+[Marketing analytics]{.tag} [Scorecard design]{.tag} [Inclusive marketing]{.tag} [GA4]{.tag} [SEO]{.tag} [Data storytelling]{.tag} [Business recommendations]{.tag} [Presentation design]{.tag}
+
+## Main takeaway {#takeaway}
+
+::: {.callout}
+The main idea of this presentation is simple: if brands want to reach diverse consumers, they need to measure the customer experience across the full digital journey. The Marketing Access Scorecard turns that problem into clear metrics that brands can understand and improve.
+:::

@@ -1,0 +1,116 @@
+---
+title: "Marketing Analytics Projects"
+description: "Marketing analytics projects by Mehrnoosh Solgi, including MAS, GA4, Shiny dashboards, segmentation, and marketing mix modeling."
+---
+
+This page shows projects where I used data, dashboards, research methods, and analytics thinking to answer marketing questions.
+
+## Featured analytics projects {#featured}
+
+::: {.project #mas}
+### Marketing Access Scorecard: Latino Brand Accessibility Analytics
+
+**Type:** Final project / group client project  
+**Focus:** Inclusive marketing analytics, brand benchmarking, digital accessibility
+
+This project studied how well major U.S. brands serve Spanish-speaking Latino consumers across digital touchpoints. The team built a Marketing Access Scorecard to measure accessibility across websites, apps, customer service, promotions, clarity, visual representation, terms and warnings, and email follow-up.
+
+::: {.role}
+**My role:** I worked mainly on AO1, which focused on developing the scorecard metrics to assess how well brands reach Spanish-speaking Latino consumers. I also contributed to the abstract, business problem, significance of the topic, and current digital marketing practice sections.
+:::
+
+**Methods and tools:** Scorecard metrics, descriptive analysis, brand benchmarking, GA4, BigQuery, R, dashboard planning, digital marketing analysis.
+
+**Business value:** The project helps brands identify gaps in Spanish-language digital accessibility and gives Garcia Research a data-driven way to explain inclusive marketing performance to clients.
+
+[View MAS report](files/MAS_Final_Report.pdf) | [View MAS presentation](files/MAS_Final_Presentation.pptx)
+:::
+
+::: {.project #ncma}
+### NCMA Web Analytics and Client Package
+
+**Type:** Group client project  
+**Focus:** Web analytics, nonprofit marketing, client recommendations
+
+This project created a final client package for NCMA. The work focused on analyzing digital performance and presenting recommendations in a clear client-facing format.
+
+::: {.role}
+**My role:** I supported the group project through research, analytics interpretation, presentation content, and client-facing recommendations.
+:::
+
+**Tools and skills:** Quarto, web analytics, client reporting, recommendations, presentation writing.
+
+Project file available upon request.
+:::
+
+::: {.project #segmentation}
+### Customer Segmentation Analysis
+
+**Type:** Group analytics project  
+**Focus:** Customer segmentation, data interpretation, targeting
+
+This project used segmentation logic to understand customer groups and explain how different segments can support better marketing decisions.
+
+::: {.role}
+**My role:** I supported analysis, interpretation, and writing. I helped connect the segmentation results to marketing decisions and target audience thinking.
+:::
+
+**Tools and skills:** R, Quarto, segmentation, customer insights, data storytelling.
+
+Project file available upon request.
+:::
+
+::: {.project #limited}
+### Limited-Time Offers and Impulse Buying in Food Mobile Apps
+
+**Type:** Group research project  
+**Focus:** Consumer behavior, experiment design, impulse buying
+
+This project studied how limited-time offers and discount size may influence impulse-buying intention in food mobile apps. The project used a 2x2 factorial experiment design with time limit and discount depth as the main conditions.
+
+::: {.role}
+**My role:** I contributed to the group project by helping with research framing, hypothesis development, survey/experiment planning, and presentation content.
+:::
+
+**Tools and skills:** Experimental design, survey research, consumer behavior, PowerPoint, quantitative research planning.
+
+Project file available upon request.
+:::
+
+::: {.project #dashboard}
+### Campaign Dashboard and Shiny App
+
+**Type:** Individual dashboard project  
+**Focus:** Interactive reporting, Shiny app deployment, campaign performance
+
+This project created a dashboard and Shiny app that lets users filter marketing campaign data by date range, select variables, and explore trends interactively.
+
+::: {.role}
+**My role:** I built and published the Shiny app, organized the dashboard story, and wrote the explanation for the audience.
+:::
+
+**Tools and skills:** R, Shiny, Quarto, Plotly, dashboard design, interactive filtering.
+
+[Open Shiny App](https://msolgi.shinyapps.io/msdm-project/)
+:::
+
+::: {.project #fourtex}
+### Marketing Mix Modeling / FourTex Web Traffic Analysis
+
+**Type:** Individual analytics assignment  
+**Focus:** Marketing mix modeling, ROMI, media contribution
+
+This project analyzed how online and offline advertising channels contributed to website traffic for FourTex. The project used regression modeling, media contribution analysis, and traffic return on marketing investment.
+
+::: {.role}
+**My role:** I completed the analysis, interpreted model results, discussed media performance, and wrote recommendations about marketing budget allocation.
+:::
+
+**Tools and skills:** R, Quarto, regression modeling, ROMI, residual diagnostics, marketing analytics.
+
+[View assignment](files/FourTex_MMM_Assignment.html)
+:::
+
+## What these projects show {#skills}
+
+Together, these projects show my interest in using analytics to make marketing decisions easier to understand. They also show experience with dashboards, web analytics, customer insights, campaign reporting, and clear communication for business audiences.
