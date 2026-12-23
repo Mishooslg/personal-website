@@ -65,7 +65,7 @@ Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SE
 
 ## Education {#education}
 
-**M.S. Digital Marketing**, Cal Poly Pomona, 2025 - Present
+**M.S. Digital Marketing**, Cal Poly Pomona, Dec 2026
 
 **B.B.A. Business Administration and Management**, Ca' Foscari University, Venice, Italy, 2019 - 2024
 
@@ -130,7 +130,7 @@ Professional brochure design and B2B brand communication for FESP's UAE office.
 ## Contact {#contact}
 
 ::: {.callout-note}
-**Email:** msolgi@cpp.edu | mehrnoosh.solgi@gmail.com  
+**Email:** mehrnoosh.solgi@gmail.com  
 **Phone:** (310) 692-3232  
 **LinkedIn:** linkedin.com/in/m-solgi-790ba977
 :::
