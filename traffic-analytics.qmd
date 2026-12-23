@@ -14,17 +14,19 @@ This page shows how I use GA4 to review my portfolio website traffic. I use this
 :::
 :::
 
-## Why this matters {#why}
+## Problem {#why}
 
-A portfolio website is also a marketing channel. If I want recruiters and employers to understand my work, I need to know which pages they visit, how they find the site, and what content gets attention.
+A portfolio website is also a marketing channel. I need to know which pages people visit, how they find the site, and what gets attention.
 
-## Data source {#data}
+## What I did {#data}
 
-The data comes from a Google Analytics 4 report snapshot for my portfolio website. The report covers the last 30 days from May 30 to June 28, 2026.
+I set up my own GA4 property and data stream. I linked Search Console, turned on the daily BigQuery export, and built a reporting dashboard. Then I reviewed a GA4 snapshot for 30 days, from May 30 to June 28, 2026.
 
-[View GA4 report snapshot](files/GA4_Report_Snapshot.pdf)
+## Tools {#tools}
 
-## Key metrics {#metrics}
+GA4, Search Console, BigQuery, Looker Studio.
+
+## Result {#findings}
 
 :::: {.grid .three}
 ::: {.card}
@@ -46,14 +48,18 @@ Events show that visitors interacted with pages on the site.
 :::
 ::::
 
-## Main findings {#findings}
+- All 13 sessions came from direct visits. Nobody found the site through search yet.
+- The home page had the most views, 9 in total. It needs to explain quickly who I am and what I do.
+- The presentation page was second with 6 views.
+- Traffic is still small, so this is an early analysis. The value is in setting up tracking and learning how to improve.
 
-- Most traffic came from direct visits, which means people likely opened the website from a direct link.
-- The home page received the most views, so it needs to quickly explain who I am and what kind of work I do.
-- The presentation page also received views, which means the presentation section should be clear and polished.
-- Traffic is still small, so this is an early-stage analysis. The value is setting up tracking and learning how to improve.
+::: {.case-figure .wide}
+![Top pages from my GA4 report, May 30 to June 28, 2026.](images/case-ga4.png){fig-alt="GA4 table of top pages. The home page has 9 views, the presentation page 6 and the marketing analytics page 1."}
+:::
 
-## Improvement actions {#actions}
+[View GA4 report snapshot](files/GA4_Report_Snapshot.pdf)
+
+## What I would improve next {#actions}
 
 :::: {.grid}
 ::: {.card}
