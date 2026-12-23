@@ -113,11 +113,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#why" id="toc-why" class="nav-link active" data-scroll-target="#why">Why this matters</a></li>
-  <li><a href="#data" id="toc-data" class="nav-link" data-scroll-target="#data">Data source</a></li>
-  <li><a href="#metrics" id="toc-metrics" class="nav-link" data-scroll-target="#metrics">Key metrics</a></li>
-  <li><a href="#findings" id="toc-findings" class="nav-link" data-scroll-target="#findings">Main findings</a></li>
-  <li><a href="#actions" id="toc-actions" class="nav-link" data-scroll-target="#actions">Improvement actions</a></li>
+  <li><a href="#why" id="toc-why" class="nav-link active" data-scroll-target="#why">Problem</a></li>
+  <li><a href="#data" id="toc-data" class="nav-link" data-scroll-target="#data">What I did</a></li>
+  <li><a href="#tools" id="toc-tools" class="nav-link" data-scroll-target="#tools">Tools</a></li>
+  <li><a href="#findings" id="toc-findings" class="nav-link" data-scroll-target="#findings">Result</a></li>
+  <li><a href="#actions" id="toc-actions" class="nav-link" data-scroll-target="#actions">What I would improve next</a></li>
   <li><a href="#business-value" id="toc-business-value" class="nav-link" data-scroll-target="#business-value">Business value</a></li>
   </ul>
 </nav>
@@ -153,16 +153,19 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </div>
 <section id="why" class="level2">
-<h2 class="anchored" data-anchor-id="why">Why this matters</h2>
-<p>A portfolio website is also a marketing channel. If I want recruiters and employers to understand my work, I need to know which pages they visit, how they find the site, and what content gets attention.</p>
+<h2 class="anchored" data-anchor-id="why">Problem</h2>
+<p>A portfolio website is also a marketing channel. I need to know which pages people visit, how they find the site, and what gets attention.</p>
 </section>
 <section id="data" class="level2">
-<h2 class="anchored" data-anchor-id="data">Data source</h2>
-<p>The data comes from a Google Analytics 4 report snapshot for my portfolio website. The report covers the last 30 days from May 30 to June 28, 2026.</p>
-<p><a href="files/GA4_Report_Snapshot.pdf">View GA4 report snapshot</a></p>
+<h2 class="anchored" data-anchor-id="data">What I did</h2>
+<p>I set up my own GA4 property and data stream. I linked Search Console, turned on the daily BigQuery export, and built a reporting dashboard. Then I reviewed a GA4 snapshot for 30 days, from May 30 to June 28, 2026.</p>
 </section>
-<section id="metrics" class="level2">
-<h2 class="anchored" data-anchor-id="metrics">Key metrics</h2>
+<section id="tools" class="level2">
+<h2 class="anchored" data-anchor-id="tools">Tools</h2>
+<p>GA4, Search Console, BigQuery, Looker Studio.</p>
+</section>
+<section id="findings" class="level2">
+<h2 class="anchored" data-anchor-id="findings">Result</h2>
 <div class="grid three">
 <section id="active-users" class="level3 card">
 <h3 class="anchored" data-anchor-id="active-users">6 active users</h3>
@@ -177,18 +180,24 @@ ul.task-list li input[type="checkbox"] {
 <p>Events show that visitors interacted with pages on the site.</p>
 </section>
 </div>
-</section>
-<section id="findings" class="level2">
-<h2 class="anchored" data-anchor-id="findings">Main findings</h2>
 <ul>
-<li>Most traffic came from direct visits, which means people likely opened the website from a direct link.</li>
-<li>The home page received the most views, so it needs to quickly explain who I am and what kind of work I do.</li>
-<li>The presentation page also received views, which means the presentation section should be clear and polished.</li>
-<li>Traffic is still small, so this is an early-stage analysis. The value is setting up tracking and learning how to improve.</li>
+<li>All 13 sessions came from direct visits. Nobody found the site through search yet.</li>
+<li>The home page had the most views, 9 in total. It needs to explain quickly who I am and what I do.</li>
+<li>The presentation page was second with 6 views.</li>
+<li>Traffic is still small, so this is an early analysis. The value is in setting up tracking and learning how to improve.</li>
 </ul>
+<div class="case-figure wide">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/case-ga4.png" class="img-fluid figure-img" alt="GA4 table of top pages. The home page has 9 views, the presentation page 6 and the marketing analytics page 1."></p>
+<figcaption>Top pages from my GA4 report, May 30 to June 28, 2026.</figcaption>
+</figure>
+</div>
+</div>
+<p><a href="files/GA4_Report_Snapshot.pdf">View GA4 report snapshot</a></p>
 </section>
 <section id="actions" class="level2">
-<h2 class="anchored" data-anchor-id="actions">Improvement actions</h2>
+<h2 class="anchored" data-anchor-id="actions">What I would improve next</h2>
 <div class="grid">
 <section id="improve-the-home-page" class="level3 card">
 <h3 class="anchored" data-anchor-id="improve-the-home-page">Improve the home page</h3>

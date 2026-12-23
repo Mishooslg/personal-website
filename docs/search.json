@@ -1,131 +1,5 @@
 [
   {
-    "objectID": "traffic-analytics.html",
-    "href": "traffic-analytics.html",
-    "title": "Website Traffic Analytics",
-    "section": "",
-    "text": "This page shows how I use GA4 to review my portfolio website traffic. I use this as a small but practical example of how analytics can improve a digital experience.\nView GA4 Snapshot"
-  },
-  {
-    "objectID": "traffic-analytics.html#website-traffic-analytics",
-    "href": "traffic-analytics.html#website-traffic-analytics",
-    "title": "Website Traffic Analytics",
-    "section": "",
-    "text": "This page shows how I use GA4 to review my portfolio website traffic. I use this as a small but practical example of how analytics can improve a digital experience.\nView GA4 Snapshot"
-  },
-  {
-    "objectID": "traffic-analytics.html#why",
-    "href": "traffic-analytics.html#why",
-    "title": "Website Traffic Analytics",
-    "section": "Why this matters",
-    "text": "Why this matters\nA portfolio website is also a marketing channel. If I want recruiters and employers to understand my work, I need to know which pages they visit, how they find the site, and what content gets attention."
-  },
-  {
-    "objectID": "traffic-analytics.html#data",
-    "href": "traffic-analytics.html#data",
-    "title": "Website Traffic Analytics",
-    "section": "Data source",
-    "text": "Data source\nThe data comes from a Google Analytics 4 report snapshot for my portfolio website. The report covers the last 30 days from May 30 to June 28, 2026.\nView GA4 report snapshot"
-  },
-  {
-    "objectID": "traffic-analytics.html#metrics",
-    "href": "traffic-analytics.html#metrics",
-    "title": "Website Traffic Analytics",
-    "section": "Key metrics",
-    "text": "Key metrics\n\n\n6 active users\nSmall early audience, useful for testing the website experience.\n\n\n5 new users\nMost users were new, which is expected for a portfolio site that is still growing.\n\n\n34 events\nEvents show that visitors interacted with pages on the site."
-  },
-  {
-    "objectID": "traffic-analytics.html#findings",
-    "href": "traffic-analytics.html#findings",
-    "title": "Website Traffic Analytics",
-    "section": "Main findings",
-    "text": "Main findings\n\nMost traffic came from direct visits, which means people likely opened the website from a direct link.\nThe home page received the most views, so it needs to quickly explain who I am and what kind of work I do.\nThe presentation page also received views, which means the presentation section should be clear and polished.\nTraffic is still small, so this is an early-stage analysis. The value is setting up tracking and learning how to improve."
-  },
-  {
-    "objectID": "traffic-analytics.html#actions",
-    "href": "traffic-analytics.html#actions",
-    "title": "Website Traffic Analytics",
-    "section": "Improvement actions",
-    "text": "Improvement actions\n\n\nImprove the home page\nMake the first section stronger with a clear career focus, photo, skills, and project highlights.\n\n\nAdd project links\nMake each project easy to open, with short summaries and clear business value.\n\n\nImprove SEO\nUse keywords such as digital marketing analytics, GA4, SEO, Shiny, Quarto, and marketing dashboards.\n\n\nTrack future behavior\nContinue checking which pages receive the most views and where visitors drop off."
-  },
-  {
-    "objectID": "traffic-analytics.html#business-value",
-    "href": "traffic-analytics.html#business-value",
-    "title": "Website Traffic Analytics",
-    "section": "Business value",
-    "text": "Business value\nFor a portfolio website, website traffic analytics helps me treat myself like a brand. Instead of guessing what visitors care about, I can use data to improve the website and make it more useful for employers."
-  },
-  {
-    "objectID": "marketing-analytics.html",
-    "href": "marketing-analytics.html",
-    "title": "Marketing Analytics Projects",
-    "section": "",
-    "text": "This page shows projects where I used data, dashboards, research methods, and analytics thinking to answer marketing questions."
-  },
-  {
-    "objectID": "marketing-analytics.html#featured",
-    "href": "marketing-analytics.html#featured",
-    "title": "Marketing Analytics Projects",
-    "section": "Featured analytics projects",
-    "text": "Featured analytics projects\n\n\nMarketing Access Scorecard: Latino Brand Accessibility Analytics\nType: Final project / group client project\nFocus: Inclusive marketing analytics, brand benchmarking, digital accessibility\nThis project studied how well major U.S. brands serve Spanish-speaking Latino consumers across digital touchpoints. The team built a Marketing Access Scorecard to measure accessibility across websites, apps, customer service, promotions, clarity, visual representation, terms and warnings, and email follow-up.\nThe first version covered 28 U.S. brands across 7 industries. The updated version covered 51 brands across 10 industries. In the updated version, brands with a Spanish link scored 33.7 points higher on average (p &lt; .001). We also compared AI and human scores. AI scored 13.1 points lower on average, so the two are not interchangeable yet.\n\nMy role: I worked mainly on AO1, which focused on developing the scorecard metrics to assess how well brands reach Spanish-speaking Latino consumers. I also contributed to the abstract, business problem, significance of the topic, and current digital marketing practice sections.\n\nMethods and tools: Scorecard metrics, descriptive analysis, brand benchmarking, GA4, BigQuery, R, dashboard planning, digital marketing analysis.\nBusiness value: The project helps brands identify gaps in Spanish-language digital accessibility and gives Garcia Research a data-driven way to explain inclusive marketing performance to clients.\nView MAS report | View MAS presentation\n\n\n\n\nNCMA Web Analytics and Client Package\nType: Group client project\nFocus: Web analytics, nonprofit marketing, client recommendations\nThis project created a final client package for NCMA. The work focused on analyzing digital performance and presenting recommendations in a clear client-facing format.\n\nMy role: I supported the group project through research, analytics interpretation, presentation content, and client-facing recommendations.\n\nTools and skills: Quarto, web analytics, client reporting, recommendations, presentation writing.\nProject file available upon request.\n\n\n\n\nCustomer Segmentation Analysis\nType: Group analytics project\nFocus: Customer segmentation, data interpretation, targeting\nThis project used segmentation logic to understand customer groups and explain how different segments can support better marketing decisions.\n\nMy role: I supported analysis, interpretation, and writing. I helped connect the segmentation results to marketing decisions and target audience thinking.\n\nTools and skills: R, Quarto, segmentation, customer insights, data storytelling.\nProject file available upon request.\n\n\n\n\nLimited-Time Offers and Impulse Buying in Food Mobile Apps\nType: Group research project\nFocus: Consumer behavior, experiment design, impulse buying\nThis project studied how limited-time offers and discount size may influence impulse-buying intention in food mobile apps. The project used a 2x2 factorial experiment design with time limit and discount depth as the main conditions.\n\nMy role: I contributed to the group project by helping with research framing, hypothesis development, survey/experiment planning, and presentation content.\n\nTools and skills: Experimental design, survey research, consumer behavior, PowerPoint, quantitative research planning.\nProject file available upon request.\n\n\n\n\nCampaign Dashboard and Shiny App\nType: Individual dashboard project\nFocus: Interactive reporting, Shiny app deployment, campaign performance\nThis project created a dashboard and Shiny app that lets users filter marketing campaign data by date range, select variables, and explore trends interactively.\n\nMy role: I built and published the Shiny app, organized the dashboard story, and wrote the explanation for the audience.\n\nTools and skills: R, Shiny, Quarto, Plotly, dashboard design, interactive filtering.\nOpen Shiny App\n\n\n\n\nMarketing Mix Modeling / FourTex Web Traffic Analysis\nType: Individual analytics assignment\nFocus: Marketing mix modeling, ROMI, media contribution\nThis project analyzed how online and offline advertising channels contributed to website traffic for FourTex. The project used regression modeling, media contribution analysis, and traffic return on marketing investment.\n\nMy role: I completed the analysis, interpreted model results, discussed media performance, and wrote recommendations about marketing budget allocation.\n\nTools and skills: R, Quarto, regression modeling, ROMI, residual diagnostics, marketing analytics.\nView assignment"
-  },
-  {
-    "objectID": "marketing-analytics.html#skills",
-    "href": "marketing-analytics.html#skills",
-    "title": "Marketing Analytics Projects",
-    "section": "What these projects show",
-    "text": "What these projects show\nTogether, these projects show my interest in using analytics to make marketing decisions easier to understand. They also show experience with dashboards, web analytics, customer insights, campaign reporting, and clear communication for business audiences."
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "This page gives a short version of my resume. A full PDF version is available for download.\nDownload Resume PDF"
-  },
-  {
-    "objectID": "resume.html#resume",
-    "href": "resume.html#resume",
-    "title": "Resume",
-    "section": "",
-    "text": "This page gives a short version of my resume. A full PDF version is available for download.\nDownload Resume PDF"
-  },
-  {
-    "objectID": "resume.html#summary",
-    "href": "resume.html#summary",
-    "title": "Resume",
-    "section": "Professional summary",
-    "text": "Professional summary\nI am a digital marketing graduate student with experience in social media, content development, marketing research, website support, brochure design, and data analytics. I am interested in roles where I can combine marketing strategy with analytics tools such as GA4, R, SQL, Tableau, BigQuery, and Quarto."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "Education",
-    "text": "Education\n\nM.S. Digital Marketing\nCal Poly Pomona, Dec 2026\n\n\nB.B.A. Business Administration and Management\nCa’ Foscari University, Venice, Italy, 2019 - 2024\n\n\nErasmus Exchange Program\nFriedrich-Alexander-Universität, Germany"
-  },
-  {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "Experience",
-    "text": "Experience\n\nMarketing Specialist, FESP S.R.L\nManaged social media channels, supported website launch, published monthly marketing content, designed brochures, and supported international communication.\n\n\nTeaching Assistant, Cal Poly Pomona\nSupported business and marketing courses, helped students in practice sessions, graded assignments, and provided academic guidance.\n\n\nMarketing and Communications Intern, FORMOLDS S.R.L\nSupported corporate communication, direct marketing policies, and media campaign planning for an event in Germany.\n\n\nLine Assistant, Amazon\nManaged daily operations across production lines, supported workforce planning, and made data-informed decisions during high-demand periods."
-  },
-  {
-    "objectID": "resume.html#skills",
-    "href": "resume.html#skills",
-    "title": "Resume",
-    "section": "Skills",
-    "text": "Skills\n\nAnalytics\nGoogle Analytics Certified GA4 BigQuery SQL R (tidyverse, Quarto) Python (pandas, scikit-learn) Tableau Looker Studio Excel (pivot tables, VLOOKUP) SPSS Qualtrics\n\n\nMarketing\nSEO (Semrush) GEO and AI search (familiar) Social Media Management Content Calendars Email Campaign Planning Marketing Mix Modeling Segmentation Forecasting Marketing Research\n\n\nTools\nWordPress Canva Google Tag Manager Search Console GitHub PowerPoint\n\n\nLanguages\nPersian (Native) English (Professional) Turkish (A2)"
-  },
-  {
-    "objectID": "resume.html#contact",
-    "href": "resume.html#contact",
-    "title": "Resume",
-    "section": "Contact",
-    "text": "Contact\n\n\n\n\n\n\nEmail: mehrnooshsolgi@gmail.com\nPhone: (310) 692-3232\nLinkedIn: linkedin.com/in/m-solgi-790ba977\nGitHub: github.com/Mishooslg"
-  },
-  {
     "objectID": "presentation.html",
     "href": "presentation.html",
     "title": "Presentation",
@@ -196,6 +70,153 @@
     "text": "Main takeaway\n\n\n\n\n\n\nThe main idea of this presentation is simple: if brands want to reach diverse consumers, they need to measure the customer experience across the full digital journey. The Marketing Access Scorecard turns that problem into clear metrics that brands can understand and improve."
   },
   {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "This page highlights digital marketing projects where I worked on strategy, communication, content planning, audience analysis, and brand presentation."
+  },
+  {
+    "objectID": "digital-marketing.html#list",
+    "href": "digital-marketing.html#list",
+    "title": "Digital Marketing Projects",
+    "section": "Project list",
+    "text": "Project list\n\n\nFESP UAE Brochure Design and Brand Communication\nProfessional work\n\nProblem\nFESP MOLD SRL makes molds in Italy. It needed marketing material for its UAE office. The information was technical and had to be clear for potential clients.\n\n\nWhat I did\nI designed the brochures. I organized the content, planned the layout, and turned technical information into simple marketing text.\n\n\nTools\nBrochure design, content editing, visual branding, B2B marketing.\n\n\nResult\nThe company got professional brochures for its UAE office. They present its mold production services, core values, product areas, and contact information.\nProject file available upon request.\n\n\n\n\n\nTRI Social Media Strategy Proposal\nGroup project\n\nProblem\nThe Trauma Resource Institute has a Scholarship Fund Giving Campaign. It needed a stronger digital presence to support donations.\n\n\nWhat I did\nI supported the audience analysis, social media ideas, campaign messages, and presentation. I focused on making the campaign clear, emotional, and easy to act on.\n\n\nTools\nSocial media research, audience segmentation, campaign planning, PowerPoint.\n\n\nResult\nWe created a social media strategy proposal for Facebook, Instagram, and LinkedIn.\nProject file available upon request.\n\n\n\n\n\nErewhon Retail Strategy\nGroup project\n\nProblem\nWe studied Erewhon’s current retail strategy. The question was how to improve customer loyalty, digital engagement, and the shopping experience.\n\n\nWhat I did\nI helped with strategy development, customer analysis, and presentation content. I connected our retail ideas to customer experience and digital engagement.\n\n\nTools\nCustomer analysis, loyalty strategy, digital journey mapping, PowerPoint.\n\n\nResult\nWe recommended improvements that connect brand positioning, customer behavior, loyalty tiers, and fulfillment options.\nProject file available upon request."
+  },
+  {
+    "objectID": "digital-marketing.html#skills",
+    "href": "digital-marketing.html#skills",
+    "title": "Digital Marketing Projects",
+    "section": "What these projects show",
+    "text": "What these projects show\nThese projects show that I can work on both the creative and strategic sides of digital marketing. I can organize information, think about the target audience, create marketing materials, and connect communication decisions to business goals."
+  },
+  {
+    "objectID": "traffic-analytics.html",
+    "href": "traffic-analytics.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "This page shows how I use GA4 to review my portfolio website traffic. I use this as a small but practical example of how analytics can improve a digital experience.\nView GA4 Snapshot"
+  },
+  {
+    "objectID": "traffic-analytics.html#website-traffic-analytics",
+    "href": "traffic-analytics.html#website-traffic-analytics",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "This page shows how I use GA4 to review my portfolio website traffic. I use this as a small but practical example of how analytics can improve a digital experience.\nView GA4 Snapshot"
+  },
+  {
+    "objectID": "traffic-analytics.html#why",
+    "href": "traffic-analytics.html#why",
+    "title": "Website Traffic Analytics",
+    "section": "Problem",
+    "text": "Problem\nA portfolio website is also a marketing channel. I need to know which pages people visit, how they find the site, and what gets attention."
+  },
+  {
+    "objectID": "traffic-analytics.html#data",
+    "href": "traffic-analytics.html#data",
+    "title": "Website Traffic Analytics",
+    "section": "What I did",
+    "text": "What I did\nI set up my own GA4 property and data stream. I linked Search Console, turned on the daily BigQuery export, and built a reporting dashboard. Then I reviewed a GA4 snapshot for 30 days, from May 30 to June 28, 2026."
+  },
+  {
+    "objectID": "traffic-analytics.html#tools",
+    "href": "traffic-analytics.html#tools",
+    "title": "Website Traffic Analytics",
+    "section": "Tools",
+    "text": "Tools\nGA4, Search Console, BigQuery, Looker Studio."
+  },
+  {
+    "objectID": "traffic-analytics.html#findings",
+    "href": "traffic-analytics.html#findings",
+    "title": "Website Traffic Analytics",
+    "section": "Result",
+    "text": "Result\n\n\n6 active users\nSmall early audience, useful for testing the website experience.\n\n\n5 new users\nMost users were new, which is expected for a portfolio site that is still growing.\n\n\n34 events\nEvents show that visitors interacted with pages on the site.\n\n\n\nAll 13 sessions came from direct visits. Nobody found the site through search yet.\nThe home page had the most views, 9 in total. It needs to explain quickly who I am and what I do.\nThe presentation page was second with 6 views.\nTraffic is still small, so this is an early analysis. The value is in setting up tracking and learning how to improve.\n\n\n\n\n\nTop pages from my GA4 report, May 30 to June 28, 2026.\n\n\n\nView GA4 report snapshot"
+  },
+  {
+    "objectID": "traffic-analytics.html#actions",
+    "href": "traffic-analytics.html#actions",
+    "title": "Website Traffic Analytics",
+    "section": "What I would improve next",
+    "text": "What I would improve next\n\n\nImprove the home page\nMake the first section stronger with a clear career focus, photo, skills, and project highlights.\n\n\nAdd project links\nMake each project easy to open, with short summaries and clear business value.\n\n\nImprove SEO\nUse keywords such as digital marketing analytics, GA4, SEO, Shiny, Quarto, and marketing dashboards.\n\n\nTrack future behavior\nContinue checking which pages receive the most views and where visitors drop off."
+  },
+  {
+    "objectID": "traffic-analytics.html#business-value",
+    "href": "traffic-analytics.html#business-value",
+    "title": "Website Traffic Analytics",
+    "section": "Business value",
+    "text": "Business value\nFor a portfolio website, website traffic analytics helps me treat myself like a brand. Instead of guessing what visitors care about, I can use data to improve the website and make it more useful for employers."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "This page shows projects where I used data, dashboards, research methods, and analytics thinking to answer marketing questions."
+  },
+  {
+    "objectID": "marketing-analytics.html#featured",
+    "href": "marketing-analytics.html#featured",
+    "title": "Marketing Analytics Projects",
+    "section": "Featured analytics projects",
+    "text": "Featured analytics projects\n\n\nMarketing Access Scorecard: Latino Brand Accessibility Analytics\nFinal group project for Garcia Research\n\nProblem\nMany U.S. brands spend a lot on marketing. But their Spanish-language experience is often incomplete. Garcia Research needed a clear way to measure how well brands serve Spanish-speaking Latino consumers.\n\n\nWhat I did\nI led the first objective, AO1. I worked on the metrics that score each brand on areas like website, app, customer service, clarity, and email follow-up. I compared brands and industries. I also tested the scoring with factor analysis, auditor comparison, and a comparison of AI and human scores. In the report, I wrote the abstract, business problem, significance, and current digital marketing practice sections.\n\n\nTools\nR, Quarto, GA4, BigQuery, scorecard metrics, brand benchmarking.\n\n\nResult\nThe first version covered 28 brands in 7 industries. The average score was 63.5 out of 100. The updated version covered 51 brands in 10 industries. Brands with a Spanish link scored 33.7 points higher on average (p &lt; .001).\nWe also found a limit. AI scored 13.1 points lower than people on average, so AI and human scores are not interchangeable yet. Garcia Research can use the scorecard to show clients where their Spanish-language gaps are.\n\n\n\n\nBrands with each feature compared with brands without it. Updated version, 51 brands.\n\n\n\nView MAS report (first version, 28 brands) | View MAS presentation (first version)\n\n\n\n\n\nNCMA Web Analytics and Client Package\nGroup client project\n\nProblem\nNCMA is a nonprofit. The client needed to understand its website performance and know what to improve.\n\n\nWhat I did\nI supported the team with research, analytics interpretation, presentation content, and recommendations for the client.\n\n\nTools\nGA4, BigQuery, R, Quarto, Looker Studio.\n\n\nResult\nWe gave the client a full package. It had a GA4 and BigQuery data mart, a Quarto report, and a Looker Studio dashboard. The dashboard covers acquisition, engagement, geography, and devices. The package also had tracking fixes.\nProject file available upon request.\n\n\n\n\n\nCustomer Segmentation Analysis\nGroup analytics project\n\nProblem\nCustomers are not all the same. One message for everyone does not work well. We wanted to find customer groups that can guide better targeting.\n\n\nWhat I did\nI supported the analysis, interpretation, and writing. I helped connect the segments to marketing decisions and target audiences.\n\n\nTools\nR, Quarto, segmentation, data storytelling.\n\n\nResult\nWe described the customer groups and explained how each one can support targeting decisions.\nProject file available upon request.\n\n\n\n\n\nLimited-Time Offers and Impulse Buying in Food Mobile Apps\nGroup research project\n\nProblem\nFood apps often use limited-time offers. We asked if a time limit and a bigger discount make people more likely to buy on impulse.\n\n\nWhat I did\nI helped with the research framing, hypotheses, survey and experiment planning, and presentation content.\n\n\nTools\nExperimental design, survey research, PowerPoint.\n\n\nResult\nWe built a 2x2 factorial experiment design. The two conditions are time limit and discount depth. The outcome is impulse-buying intention.\nProject file available upon request.\n\n\n\n\n\nCampaign Dashboard and Shiny App\nIndividual project\n\nProblem\nCampaign data is hard to explore in a static report. People need to filter it and see trends by themselves.\n\n\nWhat I did\nI built and published the Shiny app. I organized the dashboard story and wrote the explanation for the audience.\n\n\nTools\nR, Shiny, Quarto, Plotly.\n\n\nResult\nThe app is published online. Users can filter campaign data by date range, choose variables, and explore trends.\nOpen Shiny App\n\n\n\n\n\nMarketing Mix Modeling: FourTex Web Traffic\nIndividual assignment, based on a case\n\nProblem\nFourTex is a clothing brand that advertises on Google AdWords, Facebook, TV, and radio. The question was which channels really bring website traffic, and how to spend the budget.\n\n\nWhat I did\nI built a log-log regression model with 57 weeks of data. I added last week’s traffic to control for carry-over. I checked the model, calculated the traffic return for each channel, and wrote the budget recommendation.\n\n\nTools\nR, Quarto, regression modeling, residual diagnostics, return on marketing investment.\n\n\nResult\nTV took 61.2% of the budget but brought only 1.3% of the traffic from ads. Facebook had the best return, about 11.2 visits for each unit of money spent. Google AdWords was second with 6.4. I recommended moving most of the budget to Facebook and Google AdWords.\nThe model explains about 76% of the traffic movement. It looks at traffic only, so sales and brand awareness should be checked before cutting TV and radio completely.\n\n\n\n\nActual budget share compared with the share the model suggests for website traffic.\n\n\n\nView assignment"
+  },
+  {
+    "objectID": "marketing-analytics.html#skills",
+    "href": "marketing-analytics.html#skills",
+    "title": "Marketing Analytics Projects",
+    "section": "What these projects show",
+    "text": "What these projects show\nTogether, these projects show my interest in using analytics to make marketing decisions easier to understand. They also show experience with dashboards, web analytics, customer insights, campaign reporting, and clear communication for business audiences."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "This page gives a short version of my resume. A full PDF version is available for download.\nDownload Resume PDF"
+  },
+  {
+    "objectID": "resume.html#resume",
+    "href": "resume.html#resume",
+    "title": "Resume",
+    "section": "",
+    "text": "This page gives a short version of my resume. A full PDF version is available for download.\nDownload Resume PDF"
+  },
+  {
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
+    "title": "Resume",
+    "section": "Professional summary",
+    "text": "Professional summary\nI am a digital marketing graduate student with experience in social media, content development, marketing research, website support, brochure design, and data analytics. I am interested in roles where I can combine marketing strategy with analytics tools such as GA4, R, SQL, Tableau, BigQuery, and Quarto."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nM.S. Digital Marketing\nCal Poly Pomona, Dec 2026\n\n\nB.B.A. Business Administration and Management\nCa’ Foscari University, Venice, Italy, 2019 - 2024\n\n\nErasmus Exchange Program\nFriedrich-Alexander-Universität, Germany"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nMarketing Specialist, FESP S.R.L\nManaged social media channels, supported website launch, published monthly marketing content, designed brochures, and supported international communication.\n\n\nTeaching Assistant, Cal Poly Pomona\nSupported business and marketing courses, helped students in practice sessions, graded assignments, and provided academic guidance.\n\n\nMarketing and Communications Intern, FORMOLDS S.R.L\nSupported corporate communication, direct marketing policies, and media campaign planning for an event in Germany.\n\n\nLine Assistant, Amazon\nManaged daily operations across production lines, supported workforce planning, and made data-informed decisions during high-demand periods."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\n\nAnalytics\nGoogle Analytics Certified GA4 BigQuery SQL R (tidyverse, Quarto) Python (pandas, scikit-learn) Tableau Looker Studio Excel (pivot tables, VLOOKUP) SPSS Qualtrics\n\n\nMarketing\nSEO (Semrush) GEO and AI search (familiar) Social Media Management Content Calendars Email Campaign Planning Marketing Mix Modeling Segmentation Forecasting Marketing Research\n\n\nTools\nWordPress Canva Google Tag Manager Search Console GitHub PowerPoint\n\n\nLanguages\nPersian (Native) English (Professional) Turkish (A2)"
+  },
+  {
+    "objectID": "resume.html#contact",
+    "href": "resume.html#contact",
+    "title": "Resume",
+    "section": "Contact",
+    "text": "Contact\n\n\n\n\n\n\nEmail: mehrnooshsolgi@gmail.com\nPhone: (310) 692-3232\nLinkedIn: linkedin.com/in/m-solgi-790ba977\nGitHub: github.com/Mishooslg"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Mehrnoosh Solgi",
@@ -257,26 +278,5 @@
     "title": "Mehrnoosh Solgi",
     "section": "Contact",
     "text": "Contact\n\n\n\n\n\n\nNote\n\n\n\nEmail: mehrnooshsolgi@gmail.com\nPhone: (310) 692-3232\nLinkedIn: linkedin.com/in/m-solgi-790ba977"
-  },
-  {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing Projects",
-    "section": "",
-    "text": "This page highlights digital marketing projects where I worked on strategy, communication, content planning, audience analysis, and brand presentation."
-  },
-  {
-    "objectID": "digital-marketing.html#list",
-    "href": "digital-marketing.html#list",
-    "title": "Digital Marketing Projects",
-    "section": "Project list",
-    "text": "Project list\n\n\nFESP UAE Brochure Design and Brand Communication\nType: Professional work\nFocus: B2B communication, brochure design, international marketing\nI created professional brochures for FESP MOLD SRL to support the company’s communication for its UAE office. The brochures presented the company’s mold production services, core values, product areas, and contact information in a clear visual format.\n\nMy role: I worked on brochure design, content organization, visual layout, and brand communication. I helped turn technical company information into marketing material that could be used with potential clients.\n\nTools and skills: Brochure design, content editing, visual branding, B2B marketing.\nProject file available upon request.\n\n\n\n\nTRI Social Media Strategy Proposal\nType: Group project\nFocus: Social media strategy, nonprofit giving campaign, donor engagement\nThis project created a social media strategy proposal for the Trauma Resource Institute Scholarship Fund Giving Campaign. The goal was to strengthen TRI’s digital presence and support donations through Facebook, Instagram, and LinkedIn.\n\nMy role: I contributed to the group work by supporting audience analysis, social media ideas, campaign messaging, and presentation development. My focus was on making the campaign clear, emotional, and action-oriented.\n\nTools and skills: PowerPoint, social media research, campaign planning, audience segmentation, content ideas.\nProject file available upon request.\n\n\n\n\nErewhon Retail Strategy\nType: Group project\nFocus: Retail strategy, customer analysis, loyalty, digital experience\nThis project analyzed Erewhon’s current retail strategy and recommended ways to improve customer loyalty, digital engagement, and the shopping experience. The project connected brand positioning, customer behavior, loyalty tiers, and fulfillment options.\n\nMy role: I supported the group project by helping with strategy development, customer analysis, and presentation content. I also helped connect retail recommendations to customer experience and digital engagement.\n\nTools and skills: Retail strategy, customer analysis, PowerPoint, loyalty strategy, digital journey mapping.\nProject file available upon request."
-  },
-  {
-    "objectID": "digital-marketing.html#skills",
-    "href": "digital-marketing.html#skills",
-    "title": "Digital Marketing Projects",
-    "section": "What these projects show",
-    "text": "What these projects show\nThese projects show that I can work on both the creative and strategic sides of digital marketing. I can organize information, think about the target audience, create marketing materials, and connect communication decisions to business goals."
   }
 ]

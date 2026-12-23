@@ -121,7 +121,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#customer-segmentation-analysis" id="toc-customer-segmentation-analysis" class="nav-link" data-scroll-target="#customer-segmentation-analysis">Customer Segmentation Analysis</a></li>
   <li><a href="#limited-time-offers-and-impulse-buying-in-food-mobile-apps" id="toc-limited-time-offers-and-impulse-buying-in-food-mobile-apps" class="nav-link" data-scroll-target="#limited-time-offers-and-impulse-buying-in-food-mobile-apps">Limited-Time Offers and Impulse Buying in Food Mobile Apps</a></li>
   <li><a href="#campaign-dashboard-and-shiny-app" id="toc-campaign-dashboard-and-shiny-app" class="nav-link" data-scroll-target="#campaign-dashboard-and-shiny-app">Campaign Dashboard and Shiny App</a></li>
-  <li><a href="#marketing-mix-modeling-fourtex-web-traffic-analysis" id="toc-marketing-mix-modeling-fourtex-web-traffic-analysis" class="nav-link" data-scroll-target="#marketing-mix-modeling-fourtex-web-traffic-analysis">Marketing Mix Modeling / FourTex Web Traffic Analysis</a></li>
+  <li><a href="#marketing-mix-modeling-fourtex-web-traffic" id="toc-marketing-mix-modeling-fourtex-web-traffic" class="nav-link" data-scroll-target="#marketing-mix-modeling-fourtex-web-traffic">Marketing Mix Modeling: FourTex Web Traffic</a></li>
   </ul></li>
   <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">What these projects show</a></li>
   </ul>
@@ -160,81 +160,157 @@ ul.task-list li input[type="checkbox"] {
 <div id="mas" class="project">
 <section id="marketing-access-scorecard-latino-brand-accessibility-analytics" class="level3">
 <h3 class="anchored" data-anchor-id="marketing-access-scorecard-latino-brand-accessibility-analytics">Marketing Access Scorecard: Latino Brand Accessibility Analytics</h3>
-<p><strong>Type:</strong> Final project / group client project<br>
-<strong>Focus:</strong> Inclusive marketing analytics, brand benchmarking, digital accessibility</p>
-<p>This project studied how well major U.S. brands serve Spanish-speaking Latino consumers across digital touchpoints. The team built a Marketing Access Scorecard to measure accessibility across websites, apps, customer service, promotions, clarity, visual representation, terms and warnings, and email follow-up.</p>
-<p>The first version covered 28 U.S. brands across 7 industries. The updated version covered 51 brands across 10 industries. In the updated version, brands with a Spanish link scored 33.7 points higher on average (p &lt; .001). We also compared AI and human scores. AI scored 13.1 points lower on average, so the two are not interchangeable yet.</p>
-<div class="role">
-<p><strong>My role:</strong> I worked mainly on AO1, which focused on developing the scorecard metrics to assess how well brands reach Spanish-speaking Latino consumers. I also contributed to the abstract, business problem, significance of the topic, and current digital marketing practice sections.</p>
+<p><span class="case-type">Final group project for Garcia Research</span></p>
+<section id="problem" class="level4">
+<h4 class="anchored" data-anchor-id="problem">Problem</h4>
+<p>Many U.S. brands spend a lot on marketing. But their Spanish-language experience is often incomplete. Garcia Research needed a clear way to measure how well brands serve Spanish-speaking Latino consumers.</p>
+</section>
+<section id="what-i-did" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did">What I did</h4>
+<p>I led the first objective, AO1. I worked on the metrics that score each brand on areas like website, app, customer service, clarity, and email follow-up. I compared brands and industries. I also tested the scoring with factor analysis, auditor comparison, and a comparison of AI and human scores. In the report, I wrote the abstract, business problem, significance, and current digital marketing practice sections.</p>
+</section>
+<section id="tools" class="level4">
+<h4 class="anchored" data-anchor-id="tools">Tools</h4>
+<p>R, Quarto, GA4, BigQuery, scorecard metrics, brand benchmarking.</p>
+</section>
+<section id="result" class="level4">
+<h4 class="anchored" data-anchor-id="result">Result</h4>
+<p>The first version covered 28 brands in 7 industries. The average score was 63.5 out of 100. The updated version covered 51 brands in 10 industries. Brands with a Spanish link scored 33.7 points higher on average (p &lt; .001).</p>
+<p>We also found a limit. AI scored 13.1 points lower than people on average, so AI and human scores are not interchangeable yet. Garcia Research can use the scorecard to show clients where their Spanish-language gaps are.</p>
+<div class="case-figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/case-mas.svg" class="img-fluid figure-img" alt="Bar chart of score differences. Spanish link plus 33.7 points, Spanish FAQ plus 23, Spanish live chat plus 16, and chatbot plus 8.3, which is not significant."></p>
+<figcaption>Brands with each feature compared with brands without it. Updated version, 51 brands.</figcaption>
+</figure>
 </div>
-<p><strong>Methods and tools:</strong> Scorecard metrics, descriptive analysis, brand benchmarking, GA4, BigQuery, R, dashboard planning, digital marketing analysis.</p>
-<p><strong>Business value:</strong> The project helps brands identify gaps in Spanish-language digital accessibility and gives Garcia Research a data-driven way to explain inclusive marketing performance to clients.</p>
-<p><a href="files/MAS_Final_Report.pdf">View MAS report</a> | <a href="files/MAS_Final_Presentation.pptx">View MAS presentation</a></p>
+</div>
+<p><a href="files/MAS_Final_Report.pdf">View MAS report (first version, 28 brands)</a> | <a href="files/MAS_Final_Presentation.pptx">View MAS presentation (first version)</a></p>
+</section>
 </section>
 </div>
 <div id="ncma" class="project">
 <section id="ncma-web-analytics-and-client-package" class="level3">
 <h3 class="anchored" data-anchor-id="ncma-web-analytics-and-client-package">NCMA Web Analytics and Client Package</h3>
-<p><strong>Type:</strong> Group client project<br>
-<strong>Focus:</strong> Web analytics, nonprofit marketing, client recommendations</p>
-<p>This project created a final client package for NCMA. The work focused on analyzing digital performance and presenting recommendations in a clear client-facing format.</p>
-<div class="role">
-<p><strong>My role:</strong> I supported the group project through research, analytics interpretation, presentation content, and client-facing recommendations.</p>
-</div>
-<p><strong>Tools and skills:</strong> Quarto, web analytics, client reporting, recommendations, presentation writing.</p>
+<p><span class="case-type">Group client project</span></p>
+<section id="problem-1" class="level4">
+<h4 class="anchored" data-anchor-id="problem-1">Problem</h4>
+<p>NCMA is a nonprofit. The client needed to understand its website performance and know what to improve.</p>
+</section>
+<section id="what-i-did-1" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did-1">What I did</h4>
+<p>I supported the team with research, analytics interpretation, presentation content, and recommendations for the client.</p>
+</section>
+<section id="tools-1" class="level4">
+<h4 class="anchored" data-anchor-id="tools-1">Tools</h4>
+<p>GA4, BigQuery, R, Quarto, Looker Studio.</p>
+</section>
+<section id="result-1" class="level4">
+<h4 class="anchored" data-anchor-id="result-1">Result</h4>
+<p>We gave the client a full package. It had a GA4 and BigQuery data mart, a Quarto report, and a Looker Studio dashboard. The dashboard covers acquisition, engagement, geography, and devices. The package also had tracking fixes.</p>
 <p>Project file available upon request.</p>
+</section>
 </section>
 </div>
 <div id="segmentation" class="project">
 <section id="customer-segmentation-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="customer-segmentation-analysis">Customer Segmentation Analysis</h3>
-<p><strong>Type:</strong> Group analytics project<br>
-<strong>Focus:</strong> Customer segmentation, data interpretation, targeting</p>
-<p>This project used segmentation logic to understand customer groups and explain how different segments can support better marketing decisions.</p>
-<div class="role">
-<p><strong>My role:</strong> I supported analysis, interpretation, and writing. I helped connect the segmentation results to marketing decisions and target audience thinking.</p>
-</div>
-<p><strong>Tools and skills:</strong> R, Quarto, segmentation, customer insights, data storytelling.</p>
+<p><span class="case-type">Group analytics project</span></p>
+<section id="problem-2" class="level4">
+<h4 class="anchored" data-anchor-id="problem-2">Problem</h4>
+<p>Customers are not all the same. One message for everyone does not work well. We wanted to find customer groups that can guide better targeting.</p>
+</section>
+<section id="what-i-did-2" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did-2">What I did</h4>
+<p>I supported the analysis, interpretation, and writing. I helped connect the segments to marketing decisions and target audiences.</p>
+</section>
+<section id="tools-2" class="level4">
+<h4 class="anchored" data-anchor-id="tools-2">Tools</h4>
+<p>R, Quarto, segmentation, data storytelling.</p>
+</section>
+<section id="result-2" class="level4">
+<h4 class="anchored" data-anchor-id="result-2">Result</h4>
+<p>We described the customer groups and explained how each one can support targeting decisions.</p>
 <p>Project file available upon request.</p>
+</section>
 </section>
 </div>
 <div id="limited" class="project">
 <section id="limited-time-offers-and-impulse-buying-in-food-mobile-apps" class="level3">
 <h3 class="anchored" data-anchor-id="limited-time-offers-and-impulse-buying-in-food-mobile-apps">Limited-Time Offers and Impulse Buying in Food Mobile Apps</h3>
-<p><strong>Type:</strong> Group research project<br>
-<strong>Focus:</strong> Consumer behavior, experiment design, impulse buying</p>
-<p>This project studied how limited-time offers and discount size may influence impulse-buying intention in food mobile apps. The project used a 2x2 factorial experiment design with time limit and discount depth as the main conditions.</p>
-<div class="role">
-<p><strong>My role:</strong> I contributed to the group project by helping with research framing, hypothesis development, survey/experiment planning, and presentation content.</p>
-</div>
-<p><strong>Tools and skills:</strong> Experimental design, survey research, consumer behavior, PowerPoint, quantitative research planning.</p>
+<p><span class="case-type">Group research project</span></p>
+<section id="problem-3" class="level4">
+<h4 class="anchored" data-anchor-id="problem-3">Problem</h4>
+<p>Food apps often use limited-time offers. We asked if a time limit and a bigger discount make people more likely to buy on impulse.</p>
+</section>
+<section id="what-i-did-3" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did-3">What I did</h4>
+<p>I helped with the research framing, hypotheses, survey and experiment planning, and presentation content.</p>
+</section>
+<section id="tools-3" class="level4">
+<h4 class="anchored" data-anchor-id="tools-3">Tools</h4>
+<p>Experimental design, survey research, PowerPoint.</p>
+</section>
+<section id="result-3" class="level4">
+<h4 class="anchored" data-anchor-id="result-3">Result</h4>
+<p>We built a 2x2 factorial experiment design. The two conditions are time limit and discount depth. The outcome is impulse-buying intention.</p>
 <p>Project file available upon request.</p>
+</section>
 </section>
 </div>
 <div id="dashboard" class="project">
 <section id="campaign-dashboard-and-shiny-app" class="level3">
 <h3 class="anchored" data-anchor-id="campaign-dashboard-and-shiny-app">Campaign Dashboard and Shiny App</h3>
-<p><strong>Type:</strong> Individual dashboard project<br>
-<strong>Focus:</strong> Interactive reporting, Shiny app deployment, campaign performance</p>
-<p>This project created a dashboard and Shiny app that lets users filter marketing campaign data by date range, select variables, and explore trends interactively.</p>
-<div class="role">
-<p><strong>My role:</strong> I built and published the Shiny app, organized the dashboard story, and wrote the explanation for the audience.</p>
-</div>
-<p><strong>Tools and skills:</strong> R, Shiny, Quarto, Plotly, dashboard design, interactive filtering.</p>
+<p><span class="case-type">Individual project</span></p>
+<section id="problem-4" class="level4">
+<h4 class="anchored" data-anchor-id="problem-4">Problem</h4>
+<p>Campaign data is hard to explore in a static report. People need to filter it and see trends by themselves.</p>
+</section>
+<section id="what-i-did-4" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did-4">What I did</h4>
+<p>I built and published the Shiny app. I organized the dashboard story and wrote the explanation for the audience.</p>
+</section>
+<section id="tools-4" class="level4">
+<h4 class="anchored" data-anchor-id="tools-4">Tools</h4>
+<p>R, Shiny, Quarto, Plotly.</p>
+</section>
+<section id="result-4" class="level4">
+<h4 class="anchored" data-anchor-id="result-4">Result</h4>
+<p>The app is published online. Users can filter campaign data by date range, choose variables, and explore trends.</p>
 <p><a href="https://msolgi.shinyapps.io/msdm-project/">Open Shiny App</a></p>
+</section>
 </section>
 </div>
 <div id="fourtex" class="project">
-<section id="marketing-mix-modeling-fourtex-web-traffic-analysis" class="level3">
-<h3 class="anchored" data-anchor-id="marketing-mix-modeling-fourtex-web-traffic-analysis">Marketing Mix Modeling / FourTex Web Traffic Analysis</h3>
-<p><strong>Type:</strong> Individual analytics assignment<br>
-<strong>Focus:</strong> Marketing mix modeling, ROMI, media contribution</p>
-<p>This project analyzed how online and offline advertising channels contributed to website traffic for FourTex. The project used regression modeling, media contribution analysis, and traffic return on marketing investment.</p>
-<div class="role">
-<p><strong>My role:</strong> I completed the analysis, interpreted model results, discussed media performance, and wrote recommendations about marketing budget allocation.</p>
+<section id="marketing-mix-modeling-fourtex-web-traffic" class="level3">
+<h3 class="anchored" data-anchor-id="marketing-mix-modeling-fourtex-web-traffic">Marketing Mix Modeling: FourTex Web Traffic</h3>
+<p><span class="case-type">Individual assignment, based on a case</span></p>
+<section id="problem-5" class="level4">
+<h4 class="anchored" data-anchor-id="problem-5">Problem</h4>
+<p>FourTex is a clothing brand that advertises on Google AdWords, Facebook, TV, and radio. The question was which channels really bring website traffic, and how to spend the budget.</p>
+</section>
+<section id="what-i-did-5" class="level4">
+<h4 class="anchored" data-anchor-id="what-i-did-5">What I did</h4>
+<p>I built a log-log regression model with 57 weeks of data. I added last week’s traffic to control for carry-over. I checked the model, calculated the traffic return for each channel, and wrote the budget recommendation.</p>
+</section>
+<section id="tools-5" class="level4">
+<h4 class="anchored" data-anchor-id="tools-5">Tools</h4>
+<p>R, Quarto, regression modeling, residual diagnostics, return on marketing investment.</p>
+</section>
+<section id="result-5" class="level4">
+<h4 class="anchored" data-anchor-id="result-5">Result</h4>
+<p>TV took 61.2% of the budget but brought only 1.3% of the traffic from ads. Facebook had the best return, about 11.2 visits for each unit of money spent. Google AdWords was second with 6.4. I recommended moving most of the budget to Facebook and Google AdWords.</p>
+<p>The model explains about 76% of the traffic movement. It looks at traffic only, so sales and brand awareness should be checked before cutting TV and radio completely.</p>
+<div class="case-figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/case-fourtex.svg" class="img-fluid figure-img" alt="Bar chart of budget share, actual and suggested. TV 61.2% and 1.3%, radio 16.1% and 1.9%, Google AdWords 13.2% and 43.1%, Facebook 9.5% and 53.7%."></p>
+<figcaption>Actual budget share compared with the share the model suggests for website traffic.</figcaption>
+</figure>
 </div>
-<p><strong>Tools and skills:</strong> R, Quarto, regression modeling, ROMI, residual diagnostics, marketing analytics.</p>
+</div>
 <p><a href="files/FourTex_MMM_Assignment.html">View assignment</a></p>
+</section>
 </section>
 </div>
 </section>

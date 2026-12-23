@@ -10,16 +10,23 @@ This page highlights digital marketing projects where I worked on strategy, comm
 ::: {.project #fesp}
 ### FESP UAE Brochure Design and Brand Communication
 
-**Type:** Professional work  
-**Focus:** B2B communication, brochure design, international marketing
+[Professional work]{.case-type}
 
-I created professional brochures for FESP MOLD SRL to support the company's communication for its UAE office. The brochures presented the company's mold production services, core values, product areas, and contact information in a clear visual format.
+#### Problem
 
-::: {.role}
-**My role:** I worked on brochure design, content organization, visual layout, and brand communication. I helped turn technical company information into marketing material that could be used with potential clients.
-:::
+FESP MOLD SRL makes molds in Italy. It needed marketing material for its UAE office. The information was technical and had to be clear for potential clients.
 
-**Tools and skills:** Brochure design, content editing, visual branding, B2B marketing.
+#### What I did
+
+I designed the brochures. I organized the content, planned the layout, and turned technical information into simple marketing text.
+
+#### Tools
+
+Brochure design, content editing, visual branding, B2B marketing.
+
+#### Result
+
+The company got professional brochures for its UAE office. They present its mold production services, core values, product areas, and contact information.
 
 Project file available upon request.
 :::
@@ -27,16 +34,23 @@ Project file available upon request.
 ::: {.project #tri}
 ### TRI Social Media Strategy Proposal
 
-**Type:** Group project  
-**Focus:** Social media strategy, nonprofit giving campaign, donor engagement
+[Group project]{.case-type}
 
-This project created a social media strategy proposal for the Trauma Resource Institute Scholarship Fund Giving Campaign. The goal was to strengthen TRI's digital presence and support donations through Facebook, Instagram, and LinkedIn.
+#### Problem
 
-::: {.role}
-**My role:** I contributed to the group work by supporting audience analysis, social media ideas, campaign messaging, and presentation development. My focus was on making the campaign clear, emotional, and action-oriented.
-:::
+The Trauma Resource Institute has a Scholarship Fund Giving Campaign. It needed a stronger digital presence to support donations.
 
-**Tools and skills:** PowerPoint, social media research, campaign planning, audience segmentation, content ideas.
+#### What I did
+
+I supported the audience analysis, social media ideas, campaign messages, and presentation. I focused on making the campaign clear, emotional, and easy to act on.
+
+#### Tools
+
+Social media research, audience segmentation, campaign planning, PowerPoint.
+
+#### Result
+
+We created a social media strategy proposal for Facebook, Instagram, and LinkedIn.
 
 Project file available upon request.
 :::
@@ -44,16 +58,23 @@ Project file available upon request.
 ::: {.project #erewhon}
 ### Erewhon Retail Strategy
 
-**Type:** Group project  
-**Focus:** Retail strategy, customer analysis, loyalty, digital experience
+[Group project]{.case-type}
 
-This project analyzed Erewhon's current retail strategy and recommended ways to improve customer loyalty, digital engagement, and the shopping experience. The project connected brand positioning, customer behavior, loyalty tiers, and fulfillment options.
+#### Problem
 
-::: {.role}
-**My role:** I supported the group project by helping with strategy development, customer analysis, and presentation content. I also helped connect retail recommendations to customer experience and digital engagement.
-:::
+We studied Erewhon's current retail strategy. The question was how to improve customer loyalty, digital engagement, and the shopping experience.
 
-**Tools and skills:** Retail strategy, customer analysis, PowerPoint, loyalty strategy, digital journey mapping.
+#### What I did
+
+I helped with strategy development, customer analysis, and presentation content. I connected our retail ideas to customer experience and digital engagement.
+
+#### Tools
+
+Customer analysis, loyalty strategy, digital journey mapping, PowerPoint.
+
+#### Result
+
+We recommended improvements that connect brand positioning, customer behavior, loyalty tiers, and fulfillment options.
 
 Project file available upon request.
 :::
