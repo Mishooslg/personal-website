@@ -55,13 +55,13 @@ SQL
 :::
 **Technical tools**
 
-R, Quarto, Shiny, BigQuery, Tableau, Excel, GitHub, and SQL.
+R, Quarto, BigQuery, Tableau, Excel, GitHub, and SQL.
 :::
 :::
 
 ## Skills {#skills}
 
-Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SEO, social media management, marketing research, Photoshop, WordPress, GitHub, Excel, and PowerPoint.
+Google Analytics, R Programming, Quarto, SQL, BigQuery, Tableau, SPSS, SEO, social media management, marketing research, WordPress, GitHub, Excel, and PowerPoint.
 
 ## Education {#education}
 
@@ -79,7 +79,7 @@ Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SE
 
 **FESP S.R.L, Italy**
 
-Managed social media channels, supported website development, published marketing content, conducted market research, and designed brochures for international business communication.
+Managed social media channels, supported website development, published marketing content, and designed brochures for international business communication.
 :::
 
 ::: {.card}
@@ -130,7 +130,7 @@ Professional brochure design and B2B brand communication for FESP's UAE office.
 ## Contact {#contact}
 
 ::: {.callout-note}
-**Email:** mehrnoosh.solgi@gmail.com  
+**Email:** mehrnooshsolgi@gmail.com  
 **Phone:** (310) 692-3232  
 **LinkedIn:** linkedin.com/in/m-solgi-790ba977
 :::
