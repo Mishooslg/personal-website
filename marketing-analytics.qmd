@@ -128,7 +128,11 @@ R, Shiny, Quarto, Plotly.
 
 #### Result
 
-The app is published online. Users can filter campaign data by date range, choose variables, and explore trends.
+The app is published online. Users can choose a date range, channels, and a metric. They see spend, revenue, return on ad spend, and trends for five channels.
+
+::: {.case-figure .wide}
+![The Campaign Explorer app, with filters on the left.](images/case-shiny.png){fig-alt="Screenshot of the Campaign Explorer app. It shows total spend, total revenue, return on ad spend, and a revenue trend line for five channels."}
+:::
 
 [Open Shiny App](https://msolgi.shinyapps.io/msdm-project/)
 :::
