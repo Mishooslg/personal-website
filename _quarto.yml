@@ -22,6 +22,9 @@ website:
         text: Presentation
       - href: resume.qmd
         text: Resume
+    right:
+      - href: artwork.qmd
+        text: Artwork
   page-footer: "Mehrnoosh Solgi | Digital Marketing Analytics Portfolio"
 
 format:

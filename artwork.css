@@ -1,0 +1,8 @@
+/* Artwork page only. Pictures keep their own shape and are never cropped. */
+.art-gallery{columns:2;column-gap:28px;margin:28px 0}
+.art-gallery > *{break-inside:avoid;margin:0 0 28px}
+.art-gallery figure{margin:0}
+.art-gallery figure p{margin:0}
+.art-gallery img{display:block;width:100%;height:auto;border-radius:6px}
+.art-gallery figcaption{margin-top:8px;font-size:16px;color:var(--muted);text-align:left}
+@media(max-width:600px){.art-gallery{columns:1}}

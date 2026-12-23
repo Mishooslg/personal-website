@@ -1,0 +1,24 @@
+---
+title: "Artwork"
+description: "Artwork by Mehrnoosh Solgi."
+toc: false
+lightbox:
+  match: auto
+  loop: true
+css: artwork.css
+---
+
+I also make art. This page is separate from my marketing work.
+
+Select a picture to see it larger.
+
+<!--
+To add a picture:
+1. Save the image in images/artwork/
+2. Copy the line below into the gallery and change the title, details, file name and alt text
+![Title. Material, year](images/artwork/file-name.jpg){fig-alt="Short description of the picture" group="artwork"}
+Leave an empty line between pictures.
+-->
+
+::: {.art-gallery}
+:::
