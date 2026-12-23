@@ -55,17 +55,23 @@ SQL
 :::
 **Technical tools**
 
-R, Quarto, Shiny, BigQuery, Tableau, Excel, GitHub, and SQL.
+R, Quarto, BigQuery, Tableau, Excel, GitHub, and SQL.
 :::
 :::
 
 ## Skills {#skills}
 
-Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SEO, social media management, marketing research, Photoshop, WordPress, GitHub, Excel, and PowerPoint.
+Analytics: Google Analytics (GA4), BigQuery SQL, R (tidyverse, Quarto), Python (pandas, scikit-learn), Tableau, Looker Studio, Excel (pivot tables, VLOOKUP), SPSS, and Qualtrics.
+
+Marketing: SEO (Semrush), GEO and AI search (familiar), social media management, content calendars, email campaign planning, marketing mix modeling, segmentation, forecasting, and marketing research.
+
+Tools: WordPress, Canva, Google Tag Manager, Search Console, GitHub, and PowerPoint.
+
+Languages: Persian (native), English (professional), and Turkish (A2).
 
 ## Education {#education}
 
-**M.S. Digital Marketing**, Cal Poly Pomona, 2025 - Present
+**M.S. Digital Marketing**, Cal Poly Pomona, Dec 2026
 
 **B.B.A. Business Administration and Management**, Ca' Foscari University, Venice, Italy, 2019 - 2024
 
@@ -79,7 +85,7 @@ Google Analytics, R Programming, Quarto, Shiny, SQL, BigQuery, Tableau, SPSS, SE
 
 **FESP S.R.L, Italy**
 
-Managed social media channels, supported website development, published marketing content, conducted market research, and designed brochures for international business communication.
+Managed social media channels, supported website development, published marketing content, and designed brochures for international business communication.
 :::
 
 ::: {.card}
@@ -130,7 +136,7 @@ Professional brochure design and B2B brand communication for FESP's UAE office.
 ## Contact {#contact}
 
 ::: {.callout-note}
-**Email:** msolgi@cpp.edu | mehrnoosh.solgi@gmail.com  
+**Email:** mehrnooshsolgi@gmail.com  
 **Phone:** (310) 692-3232  
 **LinkedIn:** linkedin.com/in/m-solgi-790ba977
 :::
