@@ -18,6 +18,8 @@ website:
         text: Marketing Analytics
       - href: traffic-analytics.qmd
         text: Website Traffic Analytics
+      - href: work-samples.qmd
+        text: Work Samples
       - href: presentation.qmd
         text: Presentation
       - href: resume.qmd

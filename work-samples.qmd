@@ -1,0 +1,29 @@
+---
+title: "Work Samples"
+description: "Work samples by Mehrnoosh Solgi, including presentation slides."
+lightbox: true
+---
+
+This page shows pieces of my work. Click any picture to see it larger.
+
+## Slides {#slides}
+
+::: {.project #scorecard-slides}
+### Marketing Access Scorecard presentation
+
+These slides are from my final group project at Cal Poly Pomona. We measured how well U.S. brands serve Spanish-speaking Latino consumers. They come from the first version of the project, with 28 brands.
+
+::: {.sample-grid}
+![Title slide](images/work-samples/scorecard-slide-title.jpg){group="scorecard" fig-alt="Title slide of the Marketing Access Scorecard presentation, with the number 68M Hispanic consumers in the U.S."}
+
+![The problem](images/work-samples/scorecard-slide-problem.jpg){group="scorecard" fig-alt="Slide titled Brands are spending billions. Latino consumers are being left out. It shows three numbers: 68M, 53% and less than 1%."}
+
+![Results by category](images/work-samples/scorecard-slide-results.jpg){group="scorecard" fig-alt="Bar chart slide titled Brands look inclusive. They don't act inclusive. Visual appearance scores highest at 84 and app scores lowest at 37."}
+:::
+
+::: {.role}
+My role: I worked mainly on the scorecard metrics. The results slide comes from that part. This was a team project with Kayla Cortez, Matthew Melgar, Jamie Min and Roxana Rodriguez.
+:::
+
+[Download the slides](files/MAS_Final_Presentation.pptx) | [Read about the project](marketing-analytics.qmd#mas)
+:::
