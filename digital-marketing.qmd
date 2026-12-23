@@ -32,7 +32,7 @@ The company got professional brochures for its UAE office. They present its mold
 ![One side of the FESP trifold brochure.](images/case-fesp.jpg){fig-alt="Trifold brochure for FESP MOLD SRL in blue and white, with the logo, contact details for Italy, Dubai and Abu Dhabi, and an about us section."}
 :::
 
-Project file available upon request.
+[See all the brochure pages](work-samples.qmd#brochures)
 :::
 
 ::: {.project #tri}

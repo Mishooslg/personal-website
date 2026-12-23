@@ -1,0 +1,65 @@
+---
+title: "Work Samples"
+description: "Work samples by Mehrnoosh Solgi, including brochures and presentation slides."
+lightbox: true
+---
+
+This page shows pieces of my work. Click any picture to see it larger.
+
+## Brochures {#brochures}
+
+::: {.project #fesp-brochure}
+### FESP Mold company brochure
+
+I made this four-page brochure for FESP Mold, an Italian company that makes injection molds. It presents the company, its molds and how it works. The back page has the contacts for Italy, Dubai and Abu Dhabi.
+
+::: {.sample-grid .small-items}
+![Front cover](images/work-samples/fesp-brochure-page-1.jpg){group="fesp-brochure" fig-alt="Blue front cover of the FESP Mold brochure with photos of machines and the four company values."}
+
+![Mold construction](images/work-samples/fesp-brochure-page-2.jpg){group="fesp-brochure" fig-alt="Brochure page about mold construction, with a list of benefits and photos of three molds."}
+
+![Mission and process](images/work-samples/fesp-brochure-page-3.jpg){group="fesp-brochure" fig-alt="Brochure page with the company mission, the three types of molds and the five steps of the work process."}
+
+![Back cover](images/work-samples/fesp-brochure-page-4.jpg){group="fesp-brochure" fig-alt="Back cover with the FESP logo and contact details for Italy, Dubai and Abu Dhabi."}
+:::
+:::
+
+::: {.project #fesp-trifold}
+### FESP Mold trifold brochure
+
+This is a shorter version for the same company, made to fold in three. It gives the main facts on one sheet.
+
+::: {.sample-grid}
+![Outside](images/work-samples/fesp-trifold-side-1.jpg){group="fesp-trifold" fig-alt="Outside of the trifold brochure with the FESP logo, contact details and a short text about the company."}
+
+![Inside](images/work-samples/fesp-trifold-side-2.jpg){group="fesp-trifold" fig-alt="Inside of the trifold brochure with services, types of molds, sectors and reasons to choose FESP."}
+:::
+
+::: {.role}
+My role: I worked on the design, the layout and the content of both brochures. I made them in Canva in 2024.
+:::
+
+[Read about the project](digital-marketing.qmd#fesp)
+:::
+
+## Slides {#slides}
+
+::: {.project #scorecard-slides}
+### Marketing Access Scorecard presentation
+
+These slides are from my final group project at Cal Poly Pomona. We measured how well U.S. brands serve Spanish-speaking Latino consumers. They come from the first version of the project, with 28 brands.
+
+::: {.sample-grid}
+![Title slide](images/work-samples/scorecard-slide-title.jpg){group="scorecard" fig-alt="Title slide of the Marketing Access Scorecard presentation, with the number 68M Hispanic consumers in the U.S."}
+
+![The problem](images/work-samples/scorecard-slide-problem.jpg){group="scorecard" fig-alt="Slide titled Brands are spending billions. Latino consumers are being left out. It shows three numbers: 68M, 53% and less than 1%."}
+
+![Results by category](images/work-samples/scorecard-slide-results.jpg){group="scorecard" fig-alt="Bar chart slide titled Brands look inclusive. They don't act inclusive. Visual appearance scores highest at 84 and app scores lowest at 37."}
+:::
+
+::: {.role}
+My role: I worked mainly on the scorecard metrics. The results slide comes from that part. This was a team project with Kayla Cortez, Matthew Melgar, Jamie Min and Roxana Rodriguez.
+:::
+
+[Download the slides](files/MAS_Final_Presentation.pptx) | [Read about the project](marketing-analytics.qmd#mas)
+:::
