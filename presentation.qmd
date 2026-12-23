@@ -74,6 +74,7 @@ Each brand was measured across digital accessibility and customer experience are
 
 ::: {.slide-card}
 - The average brand score showed partial progress, but many brands still had clear gaps.
+- Brands with a Spanish link scored 33.7 points higher (p < .001).
 - Visual appearance was stronger than deeper customer experience areas.
 - App experience and email follow-up were two of the weakest areas.
 - Website quality was one of the strongest indicators of overall MAS performance.

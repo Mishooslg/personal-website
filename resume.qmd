@@ -59,7 +59,21 @@ Managed daily operations across production lines, supported workforce planning, 
 
 ## Skills {#skills}
 
-[Google Analytics Certified]{.tag} [SPSS]{.tag} [Tableau]{.tag} [R Programming]{.tag} [BigQuery]{.tag} [SQL]{.tag} [SEO]{.tag} [Social Media Management]{.tag} [Marketing Research]{.tag} [WordPress]{.tag} [Excel]{.tag} [PowerPoint]{.tag} [Quarto]{.tag}
+### Analytics
+
+[Google Analytics Certified]{.tag} [GA4]{.tag} [BigQuery SQL]{.tag} [R (tidyverse, Quarto)]{.tag} [Python (pandas, scikit-learn)]{.tag} [Tableau]{.tag} [Looker Studio]{.tag} [Excel (pivot tables, VLOOKUP)]{.tag} [SPSS]{.tag} [Qualtrics]{.tag}
+
+### Marketing
+
+[SEO (Semrush)]{.tag} [GEO and AI search (familiar)]{.tag} [Social Media Management]{.tag} [Content Calendars]{.tag} [Email Campaign Planning]{.tag} [Marketing Mix Modeling]{.tag} [Segmentation]{.tag} [Forecasting]{.tag} [Marketing Research]{.tag}
+
+### Tools
+
+[WordPress]{.tag} [Canva]{.tag} [Google Tag Manager]{.tag} [Search Console]{.tag} [GitHub]{.tag} [PowerPoint]{.tag}
+
+### Languages
+
+[Persian (Native)]{.tag} [English (Professional)]{.tag} [Turkish (A2)]{.tag}
 
 ## Contact {#contact}
 

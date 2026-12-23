@@ -61,7 +61,13 @@ R, Quarto, BigQuery, Tableau, Excel, GitHub, and SQL.
 
 ## Skills {#skills}
 
-Google Analytics, R Programming, Quarto, SQL, BigQuery, Tableau, SPSS, SEO, social media management, marketing research, WordPress, GitHub, Excel, and PowerPoint.
+Analytics: Google Analytics (GA4), BigQuery SQL, R (tidyverse, Quarto), Python (pandas, scikit-learn), Tableau, Looker Studio, Excel (pivot tables, VLOOKUP), SPSS, and Qualtrics.
+
+Marketing: SEO (Semrush), GEO and AI search (familiar), social media management, content calendars, email campaign planning, marketing mix modeling, segmentation, forecasting, and marketing research.
+
+Tools: WordPress, Canva, Google Tag Manager, Search Console, GitHub, and PowerPoint.
+
+Languages: Persian (native), English (professional), and Turkish (A2).
 
 ## Education {#education}
 
