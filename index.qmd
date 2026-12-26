@@ -1,7 +1,6 @@
 ---
 title: "Mehrnoosh Solgi"
 subtitle: "Digital Marketing Analytics Portfolio"
-description: "Portfolio of Mehrnoosh Solgi, focused on digital marketing analytics, dashboards, website traffic analytics, campaign performance, and marketing strategy."
 ---
 
 ::: {.hero-card}
@@ -22,13 +21,13 @@ This portfolio shows my projects in marketing analytics, website traffic analysi
 
 ## Portfolio overview {#overview}
 
-This website is my professional portfolio for recruiters, hiring managers, and employers who want to see the kind of work I can do. I kept the design simple and clean so the focus stays on my projects, skills, and experience.
+This website is my professional portfolio for recruiters, hiring managers, and employers who want to see the kind of work I can do.
 
 My main career interest is digital marketing analytics. I am especially interested in website traffic, campaign performance, customer insights, SEO, dashboards, and marketing strategy.
 
 ## Career focus {#career}
 
-I am looking for entry-level opportunities where I can use both marketing knowledge and data skills. Roles that fit my interests include digital marketing analyst, marketing analyst, performance marketing analyst, SEO analyst, marketing insights assistant, and social media analytics assistant.
+I am looking for opportunities where I can use both marketing knowledge and data skills. Roles that fit my interests include digital marketing analyst, marketing analyst, performance marketing analyst, SEO analyst, marketing insights assistant, and social media analytics assistant.
 
 ::: {.grid .three}
 ::: {.card}
@@ -79,13 +78,21 @@ Languages: Persian (native), English (professional), and Turkish (A2).
 
 ## Experience highlights {#experience}
 
-::: {.grid}
+::: {.grid .three}
 ::: {.card}
 ### Marketing Specialist
 
 **FESP S.R.L, Italy**
 
 Managed social media channels, supported website development, published marketing content, and designed brochures for international business communication.
+:::
+
+::: {.card}
+### Marketing and Communications Intern
+
+**FORMOLDS S.R.L, Italy**
+
+Handled corporate communications and direct marketing policy, and put together a media campaign to promote events in Germany.
 :::
 
 ::: {.card}
